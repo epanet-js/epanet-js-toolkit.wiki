@@ -62,119 +62,119 @@ These functions are used to perform a water quality analysis.
 
 | Function | Description |
 | --- | --- |
-| <code>solveQ</code> | Runs a complete water quality simulation with results at uniform reporting intervals written to the project's binary output file. |
-| <code>openQ</code> | Opens a project's water quality solver. |
-| <code>initQ</code> | Initializes a network prior to running a water quality analysis. |
-| <code>runQ</code> | Makes hydraulic and water quality results at the start of the current time period available to a project's water quality solver. |
-| <code>nextQ</code> | Advances a water quality simulation over the time until the next hydraulic event. |
-| <code>stepQ</code> | Advances a water quality simulation by a single water quality time step. |
-| <code>closeQ</code> | Closes the water quality solver, freeing all of its allocated memory. |
+| <a href="Water-Quality-Analysis-Functions#solveQ"><code>solveQ</code></a> | Runs a complete water quality simulation with results at uniform reporting intervals written to the project's binary output file. |
+| <a href="Water-Quality-Analysis-Functions#openQ"><code>openQ</code></a> | Opens a project's water quality solver. |
+| <a href="Water-Quality-Analysis-Functions#initQ"><code>initQ</code></a> | Initializes a network prior to running a water quality analysis. |
+| <a href="Water-Quality-Analysis-Functions#runQ"><code>runQ</code></a> | Makes hydraulic and water quality results at the start of the current time period available to a project's water quality solver. |
+| <a href="Water-Quality-Analysis-Functions#nextQ"><code>nextQ</code></a> | Advances a water quality simulation over the time until the next hydraulic event. |
+| <a href="Water-Quality-Analysis-Functions#stepQ"><code>stepQ</code></a> | Advances a water quality simulation by a single water quality time step. |
+| <a href="Water-Quality-Analysis-Functions#closeQ"><code>closeQ</code></a> | Closes the water quality solver, freeing all of its allocated memory. |
 
 ## Reporting Functions
 These functions are used to report simulation results. 
 
 | Function | Description |
 | --- | --- |
-| <code>writeLine</code> | Writes a line of text to a project's report file. |
-| <code>report</code> | Writes simulation results in a tabular format to a project's report file. |
-| <code>copyReport</code> | Copies the current contents of a project's report file to another file. |
-| <code>clearReport</code> | Clears the contents of a project's report file. |
-| <code>resetReport</code> | Resets a project's report options to their default values. |
-| <code>setReport</code> | Processes a reporting format command. |
-| <code>setStatusReport</code> | Sets the level of hydraulic status reporting. |
-| <code>getStatistic</code> | Retrieves a particular simulation statistic. |
-| <code>getResultIndex</code> | Retrieves the order in which a node or link appears in an output file. |
+| <a href="Reporting-Functions#writeLine"><code>writeLine</code></a> | Writes a line of text to a project's report file. |
+| <a href="Reporting-Functions#report"><code>report</code></a> | Writes simulation results in a tabular format to a project's report file. |
+| <a href="Reporting-Functions#copyReport"><code>copyReport</code></a> | Copies the current contents of a project's report file to another file. |
+| <a href="Reporting-Functions#clearReport"><code>clearReport</code></a> | Clears the contents of a project's report file. |
+| <a href="Reporting-Functions#resetReport"><code>resetReport</code></a> | Resets a project's report options to their default values. |
+| <a href="Reporting-Functions#setReport"><code>setReport</code></a> | Processes a reporting format command. |
+| <a href="Reporting-Functions#setStatusReport"><code>setStatusReport</code></a> | Sets the level of hydraulic status reporting. |
+| <a href="Reporting-Functions#getStatistic"><code>getStatistic</code></a> | Retrieves a particular simulation statistic. |
+| <a href="Reporting-Functions#getResultIndex"><code>getResultIndex</code></a> | Retrieves the order in which a node or link appears in an output file. |
 
 ## Analysis Options Functions
 These functions are used to get and set analysis options.
 
 | Function | Description |
 | --- | --- |
-| <code>getFlowUnits</code> | Retrieves a project's flow units. |
-| <code>getOption</code> | Retrieves the value of an analysis option. |
-| <code>getQualityInfo</code> | Gets information about the type of water quality analysis requested. |
-| <code>getQualityType</code> | Retrieves the type of water quality analysis to be run. |
-| <code>getTimeParameter</code> | Retrieves the value of a time parameter. |
-| <code>setFlowUnits</code> | Sets a project's flow units. |
-| <code>setOption</code> | Sets the value for an anlysis option. |
-| <code>setQualityType</code> | Sets the type of water quality analysis to run. |
-| <code>setTimeParameter</code> | Sets the value of a time parameter. |
+| <a href="Analysis-Options-Functions#getFlowUnits"><code>getFlowUnits</code></a> | Retrieves a project's flow units. |
+| <a href="Analysis-Options-Functions#getOption"><code>getOption</code></a> | Retrieves the value of an analysis option. |
+| <a href="Analysis-Options-Functions#getQualityInfo"><code>getQualityInfo</code></a> | Gets information about the type of water quality analysis requested. |
+| <a href="Analysis-Options-Functions#getQualityType"><code>getQualityType</code></a> | Retrieves the type of water quality analysis to be run. |
+| <a href="Analysis-Options-Functions#getTimeParameter"><code>getTimeParameter</code></a> | Retrieves the value of a time parameter. |
+| <a href="Analysis-Options-Functions#setFlowUnits"><code>setFlowUnits</code></a> | Sets a project's flow units. |
+| <a href="Analysis-Options-Functions#setOption"><code>setOption</code></a> | Sets the value for an anlysis option. |
+| <a href="Analysis-Options-Functions#setQualityType"><code>setQualityType</code></a> | Sets the type of water quality analysis to run. |
+| <a href="Analysis-Options-Functions#setTimeParameter"><code>setTimeParameter</code></a> | Sets the value of a time parameter. |
 
 ## Network Node Functions
 These functions are used for working with network nodes.
 
 | Function | Description |
 | --- | --- |
-| <code>addNode</code> | Adds a new node to a project. |
-| <code>deleteNode</code> | Deletes a node from a project. |
-| <code>getNodeIndex</code> | Gets the index of a node given its ID name. |
-| <code>getNodeId</code> | Gets the ID name of a node given its index. |
-| <code>setNodeId</code> | Changes the ID name of a node. |
-| <code>getNodeType</code> | Retrieves a node's type given its index. |
-| <code>getNodeValue</code> | Retrieves a property value for a node. |
-| <code>setNodeValue</code> | Sets a property value for a node. |
-| <code>setJunctionData</code> | Sets a group of properties for a junction node. |
-| <code>setTankData</code> | Sets a group of properties for a tank node. |
-| <code>getCoordinates</code> | Gets the (x,y) coordinates of a node. |
-| <code>setCoordinates</code> | Sets the (x,y) coordinates of a node. |
+| <a href="Network-Node-Functions#addNode"><code>addNode</code></a> | Adds a new node to a project. |
+| <a href="Network-Node-Functions#deleteNode"><code>deleteNode</code></a> | Deletes a node from a project. |
+| <a href="Network-Node-Functions#getNodeIndex"><code>getNodeIndex</code></a> | Gets the index of a node given its ID name. |
+| <a href="Network-Node-Functions#getNodeId"><code>getNodeId</code></a> | Gets the ID name of a node given its index. |
+| <a href="Network-Node-Functions#setNodeId"><code>setNodeId</code></a> | Changes the ID name of a node. |
+| <a href="Network-Node-Functions#getNodeType"><code>getNodeType</code></a> | Retrieves a node's type given its index. |
+| <a href="Network-Node-Functions#getNodeValue"><code>getNodeValue</code></a> | Retrieves a property value for a node. |
+| <a href="Network-Node-Functions#setNodeValue"><code>setNodeValue</code></a> | Sets a property value for a node. |
+| <a href="Network-Node-Functions#setJunctionData"><code>setJunctionData</code></a> | Sets a group of properties for a junction node. |
+| <a href="Network-Node-Functions#setTankData"><code>setTankData</code></a> | Sets a group of properties for a tank node. |
+| <a href="Network-Node-Functions#getCoordinates"><code>getCoordinates</code></a> | Gets the (x,y) coordinates of a node. |
+| <a href="Network-Node-Functions#setCoordinates"><code>setCoordinates</code></a> | Sets the (x,y) coordinates of a node. |
 
 ## Nodal Demand Functions
 These functions are used for managing nodal demands.
 
 | Function | Description |
 | --- | --- |
-| <code>addDemand</code> | appends a new demand to a junction node demands list. |
-| <code>deleteDemand</code> | deletes a demand from a junction node. |
-| <code>getBaseDemand</code> | Gets the base demand for one of a node's demand categories. |
-| <code>getDemandIndex</code> | Retrieves the index of a node's named demand category. |
-| <code>getDemandModel</code> | Retrieves the type of demand model in use and its parameters. |
-| <code>getDemandName</code> | Retrieves the name of a node's demand category. |
-| <code>getDemandPattern</code> | Retrieves the index of a time pattern assigned to one of a node's demand categories. |
-| <code>getNumberOfDemands</code> | Retrieves the number of demand categories for a junction node. |
-| <code>setBaseDemand</code> | Sets the base demand for one of a node's demand categories. |
-| <code>setDemandModel</code> | Sets the type of demand model to use and its parameters. |
-| <code>setDemandName</code> | Assigns a name to a node's demand category. |
-| <code>setDemandPattern</code> | Sets the index of a time pattern used for one of a node's demand categories. |
+| <a href="Nodal-Demand-Functions#addDemand"><code>addDemand</code></a> | appends a new demand to a junction node demands list. |
+| <a href="Nodal-Demand-Functions#deleteDemand"><code>deleteDemand</code></a> | deletes a demand from a junction node. |
+| <a href="Nodal-Demand-Functions#getBaseDemand"><code>getBaseDemand</code></a> | Gets the base demand for one of a node's demand categories. |
+| <a href="Nodal-Demand-Functions#getDemandIndex"><code>getDemandIndex</code></a> | Retrieves the index of a node's named demand category. |
+| <a href="Nodal-Demand-Functions#getDemandModel"><code>getDemandModel</code></a> | Retrieves the type of demand model in use and its parameters. |
+| <a href="Nodal-Demand-Functions#getDemandName"><code>getDemandName</code></a> | Retrieves the name of a node's demand category. |
+| <a href="Nodal-Demand-Functions#getDemandPattern"><code>getDemandPattern</code></a> | Retrieves the index of a time pattern assigned to one of a node's demand categories. |
+| <a href="Nodal-Demand-Functions#getNumberOfDemands"><code>getNumberOfDemands</code></a> | Retrieves the number of demand categories for a junction node. |
+| <a href="Nodal-Demand-Functions#setBaseDemand"><code>setBaseDemand</code></a> | Sets the base demand for one of a node's demand categories. |
+| <a href="Nodal-Demand-Functions#setDemandModel"><code>setDemandModel</code></a> | Sets the type of demand model to use and its parameters. |
+| <a href="Nodal-Demand-Functions#setDemandName"><code>setDemandName</code></a> | Assigns a name to a node's demand category. |
+| <a href="Nodal-Demand-Functions#setDemandPattern"><code>setDemandPattern</code></a> | Sets the index of a time pattern used for one of a node's demand categories. |
 
 ## Network Link Functions
 These functions are used for working with network links. 
 
 | Function | Description |
 | --- | --- |
-| <code>addLink</code> | Adds a new link to a project. |
-| <code>deleteLink</code> | Deletes a link from the project. |
-| <code>getLinkIndex</code> | Gets the index of a link given its ID name. |
-| <code>getLinkId</code> | Gets the ID name of a link given its index. |
-| <code>setLinkId</code> | Changes the ID name of a link. |
-| <code>getLinkType</code> | Retrieves a link's type. |
-| <code>setLinkType</code> | Changes a link's type. |
-| <code>getLinkNodes</code> | Gets the indexes of a link's start- and end-nodes. |
-| <code>setLinkNodes</code> | Sets the indexes of a link's start- and end-nodes. |
-| <code>getLinkValue</code> | Retrieves a property value for a link. |
-| <code>setLinkValue</code> | Sets a property value for a link. |
-| <code>setPipeData</code> | Sets a group of properties for a pipe link. |
-| <code>getPumpType</code> | Retrieves the type of head curve used by a pump. |
-| <code>getHeadCurveIndex</code> | Retrieves the curve assigned to a pump's head curve. |
-| <code>setHeadCurveIndex</code> | Assigns a curve to a pump's head curve. |
-| <code>getVertexCount</code> | Retrieves the number of internal vertex points assigned to a link. |
-| <code>getVertex</code> | Retrieves the coordinate's of a vertex point assigned to a link. |
-| <code>setVertices</code> | Assigns a set of internal vertex points to a link. |
+| <a href="Network-Link-Functions#addLink"><code>addLink</code></a> | Adds a new link to a project. |
+| <a href="Network-Link-Functions#deleteLink"><code>deleteLink</code></a> | Deletes a link from the project. |
+| <a href="Network-Link-Functions#getLinkIndex"><code>getLinkIndex</code></a> | Gets the index of a link given its ID name. |
+| <a href="Network-Link-Functions#getLinkId"><code>getLinkId</code></a> | Gets the ID name of a link given its index. |
+| <a href="Network-Link-Functions#setLinkId"><code>setLinkId</code></a> | Changes the ID name of a link. |
+| <a href="Network-Link-Functions#getLinkType"><code>getLinkType</code></a> | Retrieves a link's type. |
+| <a href="Network-Link-Functions#setLinkType"><code>setLinkType</code></a> | Changes a link's type. |
+| <a href="Network-Link-Functions#getLinkNodes"><code>getLinkNodes</code></a> | Gets the indexes of a link's start- and end-nodes. |
+| <a href="Network-Link-Functions#setLinkNodes"><code>setLinkNodes</code></a> | Sets the indexes of a link's start- and end-nodes. |
+| <a href="Network-Link-Functions#getLinkValue"><code>getLinkValue</code></a> | Retrieves a property value for a link. |
+| <a href="Network-Link-Functions#setLinkValue"><code>setLinkValue</code></a> | Sets a property value for a link. |
+| <a href="Network-Link-Functions#setPipeData"><code>setPipeData</code></a> | Sets a group of properties for a pipe link. |
+| <a href="Network-Link-Functions#getPumpType"><code>getPumpType</code></a> | Retrieves the type of head curve used by a pump. |
+| <a href="Network-Link-Functions#getHeadCurveIndex"><code>getHeadCurveIndex</code></a> | Retrieves the curve assigned to a pump's head curve. |
+| <a href="Network-Link-Functions#setHeadCurveIndex"><code>setHeadCurveIndex</code></a> | Assigns a curve to a pump's head curve. |
+| <a href="Network-Link-Functions#getVertexCount"><code>getVertexCount</code></a> | Retrieves the number of internal vertex points assigned to a link. |
+| <a href="Network-Link-Functions#getVertex"><code>getVertex</code></a> | Retrieves the coordinate's of a vertex point assigned to a link. |
+| <a href="Network-Link-Functions#setVertices"><code>setVertices</code></a> | Assigns a set of internal vertex points to a link. |
 
 ## Time Pattern Functions
 These functions are used for working with time patterns. 
 
 | Function | Description |
 | --- | --- |
-| <code>addPattern</code> | Adds a new time pattern to a project. |
-| <code>deletePattern</code> | Deletes a time pattern from a project. |
-| <code>getPatternIndex</code> | Retrieves the index of a time pattern given its ID name. |
-| <code>getPatternId</code> | Retrieves the ID name of a time pattern given its index. |
-| <code>setPatternId</code> | Changes the ID name of a time pattern given its index. |
-| <code>getPatternLenth</code> | Retrieves the number of time periods in a time pattern. |
-| <code>getPatternValue</code> | Retrieves a time pattern's factor for a given time period. |
-| <code>setPatternValue</code> | Sets a time pattern's factor for a given time period. |
-| <code>getAveragePatternValue</code> | Retrieves the average of all pattern factors in a time pattern. |
-| <code>setPattern</code> | Sets the pattern factors for a given time pattern. |
+| <a href="Time-Pattern-Functions#addPattern"><code>addPattern</code></a> | Adds a new time pattern to a project. |
+| <a href="Time-Pattern-Functions#deletePattern"><code>deletePattern</code></a> | Deletes a time pattern from a project. |
+| <a href="Time-Pattern-Functions#getPatternIndex"><code>getPatternIndex</code></a> | Retrieves the index of a time pattern given its ID name. |
+| <a href="Time-Pattern-Functions#getPatternId"><code>getPatternId</code></a> | Retrieves the ID name of a time pattern given its index. |
+| <a href="Time-Pattern-Functions#setPatternId"><code>setPatternId</code></a> | Changes the ID name of a time pattern given its index. |
+| <a href="Time-Pattern-Functions#getPatternLenth"><code>getPatternLenth</code></a> | Retrieves the number of time periods in a time pattern. |
+| <a href="Time-Pattern-Functions#getPatternValue"><code>getPatternValue</code></a> | Retrieves a time pattern's factor for a given time period. |
+| <a href="Time-Pattern-Functions#setPatternValue"><code>setPatternValue</code></a> | Sets a time pattern's factor for a given time period. |
+| <a href="Time-Pattern-Functions#getAveragePatternValue"><code>getAveragePatternValue</code></a> | Retrieves the average of all pattern factors in a time pattern. |
+| <a href="Time-Pattern-Functions#setPattern"><code>setPattern</code></a> | Sets the pattern factors for a given time pattern. |
 
 
 ## Data Curve Functions
@@ -182,43 +182,43 @@ These functions are used for working with data curves.
 
 | Function | Description |
 | --- | --- |
-| <code>addCurve</code> | Adds a new data curve to a project. |
-| <code>deleteCurve</code> | Deletes a data curve from a project. |
-| <code>getCurveIndex</code> | Retrieves the index of a curve given its ID name. |
-| <code>getCurveId</code> | Retrieves the ID name of a curve given its index. |
-| <code>setCurveId</code> | Changes the ID name of a data curve given its index. |
-| <code>getCurveLenth</code> | Retrieves the number of points in a curve. |
-| <code>getCurveType</code> | Retrieves a curve's type. |
-| <code>getCurveValue</code> | Retrieves the value of a single data point for a curve. |
-| <code>setCurveValue</code> | Sets the value of a single data point for a curve. |
-| <code>setCurve</code> | assigns a set of data points to a curve. |
+| <a href="Data-Curve-Functions#addCurve"><code>addCurve</code></a> | Adds a new data curve to a project. |
+| <a href="Data-Curve-Functions#deleteCurve"><code>deleteCurve</code></a> | Deletes a data curve from a project. |
+| <a href="Data-Curve-Functions#getCurveIndex"><code>getCurveIndex</code></a> | Retrieves the index of a curve given its ID name. |
+| <a href="Data-Curve-Functions#getCurveId"><code>getCurveId</code></a> | Retrieves the ID name of a curve given its index. |
+| <a href="Data-Curve-Functions#setCurveId"><code>setCurveId</code></a> | Changes the ID name of a data curve given its index. |
+| <a href="Data-Curve-Functions#getCurveLenth"><code>getCurveLenth</code></a> | Retrieves the number of points in a curve. |
+| <a href="Data-Curve-Functions#getCurveType"><code>getCurveType</code></a> | Retrieves a curve's type. |
+| <a href="Data-Curve-Functions#getCurveValue"><code>getCurveValue</code></a> | Retrieves the value of a single data point for a curve. |
+| <a href="Data-Curve-Functions#setCurveValue"><code>setCurveValue</code></a> | Sets the value of a single data point for a curve. |
+| <a href="Data-Curve-Functions#setCurve"><code>setCurve</code></a> | assigns a set of data points to a curve. |
 
 ## Simple Control Functions
 These functions are used for working with simple conditional controls.
 
 | Function | Description |
 | --- | --- |
-| <code>addControl</code> | Adds a new simple control to a project. |
-| <code>deleteControl</code> | Deletes an existing simple control. |
-| <code>getControl</code> | Retrieves the properties of a simple control. |
-| <code>setControl</code> | Sets the properties of an existing simple control. |
+| <a href="Simple-Control-Functions#addControl"><code>addControl</code></a> | Adds a new simple control to a project. |
+| <a href="Simple-Control-Functions#deleteControl"><code>deleteControl</code></a> | Deletes an existing simple control. |
+| <a href="Simple-Control-Functions#getControl"><code>getControl</code></a> | Retrieves the properties of a simple control. |
+| <a href="Simple-Control-Functions#setControl"><code>setControl</code></a> | Sets the properties of an existing simple control. |
 
 ## Rule-Based Control Functions
 These functions are used for working with rule-based controls.
 
 | Function | Description |
 | --- | --- |
-| <code>addRule</code> | Adds a new rule-based control to a project. |
-| <code>deleteRule</code> | Deletes an existing rule-based control. |
-| <code>getRule</code> | Retrieves summary information about a rule-based control. |
-| <code>getRuleId</code> | Gets the ID name of a rule-based control given its index. |
-| <code>getPremise</code> | Gets the properties of a premise in a rule-based control. |
-| <code>setPremise</code> | Sets the properties of a premise in a rule-based control. |
-| <code>setPremiseIndex</code> | Sets the index of an object in a premise of a rule-based control. |
-| <code>setPremiseStatus</code> | Sets the status being compared to in a premise of a rule-based control. |
-| <code>setPremiseValue</code> | Sets the value in a premise of a rule-based control. |
-| <code>getThenAction</code> | Gets the properties of a THEN action in a rule-based control. |
-| <code>setThenAction</code> | Sets the properties of a THEN action in a rule-based control. |
-| <code>getElseAction</code> | Gets the properties of an ELSE action in a rule-based control. |
-| <code>setElseAction</code> | Sets the properties of an ELSE action in a rule-based control. |
-| <code>setRulePriority</code> | Sets the priority of a rule-based control. |
+| <a href="Rule-Based-Control-Functions#addRule"><code>addRule</code></a> | Adds a new rule-based control to a project. |
+| <a href="Rule-Based-Control-Functions#deleteRule"><code>deleteRule</code></a> | Deletes an existing rule-based control. |
+| <a href="Rule-Based-Control-Functions#getRule"><code>getRule</code></a> | Retrieves summary information about a rule-based control. |
+| <a href="Rule-Based-Control-Functions#getRuleId"><code>getRuleId</code></a> | Gets the ID name of a rule-based control given its index. |
+| <a href="Rule-Based-Control-Functions#getPremise"><code>getPremise</code></a> | Gets the properties of a premise in a rule-based control. |
+| <a href="Rule-Based-Control-Functions#setPremise"><code>setPremise</code></a> | Sets the properties of a premise in a rule-based control. |
+| <a href="Rule-Based-Control-Functions#setPremiseIndex"><code>setPremiseIndex</code></a> | Sets the index of an object in a premise of a rule-based control. |
+| <a href="Rule-Based-Control-Functions#setPremiseStatus"><code>setPremiseStatus</code></a> | Sets the status being compared to in a premise of a rule-based control. |
+| <a href="Rule-Based-Control-Functions#setPremiseValue"><code>setPremiseValue</code></a> | Sets the value in a premise of a rule-based control. |
+| <a href="Rule-Based-Control-Functions#getThenAction"><code>getThenAction</code></a> | Gets the properties of a THEN action in a rule-based control. |
+| <a href="Rule-Based-Control-Functions#setThenAction"><code>setThenAction</code></a> | Sets the properties of a THEN action in a rule-based control. |
+| <a href="Rule-Based-Control-Functions#getElseAction"><code>getElseAction</code></a> | Gets the properties of an ELSE action in a rule-based control. |
+| <a href="Rule-Based-Control-Functions#setElseAction"><code>setElseAction</code></a> | Sets the properties of an ELSE action in a rule-based control. |
+| <a href="Rule-Based-Control-Functions#setRulePriority"><code>setRulePriority</code></a> | Sets the priority of a rule-based control. |
