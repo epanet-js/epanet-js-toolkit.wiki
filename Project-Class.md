@@ -42,7 +42,7 @@ These functions are used to manage a project [More...](Project-Functions)
 | <a href="Project-Functions#saveInpFile"><code>saveInpFile</code></a> | Saves a project's data to an EPANET-formatted text file. |
 
 ## Hydraulic Analysis Functions
-These functions are used to perform a hydraulic analysis.
+These functions are used to perform a hydraulic analysis. [More...](Hydraulic-Analysis-Functions)
 
 | Function | Description |
 | --- | --- |
@@ -58,7 +58,7 @@ These functions are used to perform a hydraulic analysis.
 
 
 ## Water Quality Analysis Functions
-These functions are used to perform a water quality analysis.
+These functions are used to perform a water quality analysis. [More...](Water-Quality-Analysis-Functions)
 
 | Function | Description |
 | --- | --- |
@@ -71,7 +71,7 @@ These functions are used to perform a water quality analysis.
 | <a href="Water-Quality-Analysis-Functions#closeQ"><code>closeQ</code></a> | Closes the water quality solver, freeing all of its allocated memory. |
 
 ## Reporting Functions
-These functions are used to report simulation results. 
+These functions are used to report simulation results.  [More...](Reporting-Functions)
 
 | Function | Description |
 | --- | --- |
@@ -86,7 +86,7 @@ These functions are used to report simulation results.
 | <a href="Reporting-Functions#getResultIndex"><code>getResultIndex</code></a> | Retrieves the order in which a node or link appears in an output file. |
 
 ## Analysis Options Functions
-These functions are used to get and set analysis options.
+These functions are used to get and set analysis options. [More...](Analysis-Options-Functions)
 
 | Function | Description |
 | --- | --- |
@@ -101,7 +101,7 @@ These functions are used to get and set analysis options.
 | <a href="Analysis-Options-Functions#setTimeParameter"><code>setTimeParameter</code></a> | Sets the value of a time parameter. |
 
 ## Network Node Functions
-These functions are used for working with network nodes.
+These functions are used for working with network nodes. [More...](Network-Node-Functions)
 
 | Function | Description |
 | --- | --- |
@@ -119,7 +119,7 @@ These functions are used for working with network nodes.
 | <a href="Network-Node-Functions#setCoordinates"><code>setCoordinates</code></a> | Sets the (x,y) coordinates of a node. |
 
 ## Nodal Demand Functions
-These functions are used for managing nodal demands.
+These functions are used for managing nodal demands. [More...](Nodal-Demand-Functions)
 
 | Function | Description |
 | --- | --- |
@@ -137,7 +137,8 @@ These functions are used for managing nodal demands.
 | <a href="Nodal-Demand-Functions#setDemandPattern"><code>setDemandPattern</code></a> | Sets the index of a time pattern used for one of a node's demand categories. |
 
 ## Network Link Functions
-These functions are used for working with network links. 
+These functions are used for working with network links.  [More...](Network-Link-Functions)
+
 
 | Function | Description |
 | --- | --- |
@@ -161,7 +162,7 @@ These functions are used for working with network links.
 | <a href="Network-Link-Functions#setVertices"><code>setVertices</code></a> | Assigns a set of internal vertex points to a link. |
 
 ## Time Pattern Functions
-These functions are used for working with time patterns. 
+These functions are used for working with time patterns.  [More...](Time-Pattern-Functions)
 
 | Function | Description |
 | --- | --- |
@@ -178,7 +179,7 @@ These functions are used for working with time patterns.
 
 
 ## Data Curve Functions
-These functions are used for working with data curves.
+These functions are used for working with data curves. [More...](Data-Curve-Functions)
 
 | Function | Description |
 | --- | --- |
@@ -194,7 +195,7 @@ These functions are used for working with data curves.
 | <a href="Data-Curve-Functions#setCurve"><code>setCurve</code></a> | assigns a set of data points to a curve. |
 
 ## Simple Control Functions
-These functions are used for working with simple conditional controls.
+These functions are used for working with simple conditional controls. [More...](Simple-Control-Functions)
 
 | Function | Description |
 | --- | --- |
@@ -204,7 +205,7 @@ These functions are used for working with simple conditional controls.
 | <a href="Simple-Control-Functions#setControl"><code>setControl</code></a> | Sets the properties of an existing simple control. |
 
 ## Rule-Based Control Functions
-These functions are used for working with rule-based controls.
+These functions are used for working with rule-based controls.[More...](Rule-Based-Control-Functions)
 
 | Function | Description |
 | --- | --- |
