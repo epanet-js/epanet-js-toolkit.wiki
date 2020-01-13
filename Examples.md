@@ -1,6 +1,3 @@
-## Examples
-
-
 * [Step through the hydraulic simulation](#step-through-the-hydraulic-simulation)
 * [New model builder API](#new-model-builder-api)
 
