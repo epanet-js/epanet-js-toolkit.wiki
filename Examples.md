@@ -1,11 +1,13 @@
 ## Examples
 
+
+* [Step through the hydraulic simulation](#step-through-the-hydraulic-simulation)
+* [New model builder API](#new-model-builder-api)
+
+
 ### Step through the hydraulic simulation
 
 Use the openH - initH - runH - nextH - closeH series of functions to step through the simulation one hydraulic time step at a time.
-
-<details><summary>Click to show code</summary>
-<p>
 
 
 ```js
@@ -40,17 +42,13 @@ model.saveH();
 model.closeH();
 ```
 
-</p>
-</details>
-
 
 
 ### New model builder API
 
 Allows networks to be built completely from function calls instead of from an input file.
 
-<details><summary>Click to show code</summary>
-<p>
+
 
 
 ```js
@@ -69,5 +67,3 @@ model.setJunctionData(n2Index, 400, 0, '');
 const l1Index = model.addLink('L1',LinkType.Pipe,'N1','N2')
 ```
 
-</p>
-</details>
