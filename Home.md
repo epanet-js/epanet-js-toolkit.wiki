@@ -32,3 +32,5 @@ Welcome to the epanet-js wiki!
  • [Simple Control Functions](Simple-Control-Functions)
 
  • [Rule-Based Control Functions](Rule-Based-Control-Functions)
+
+[Enumerated Types](Enumerated-Types)
