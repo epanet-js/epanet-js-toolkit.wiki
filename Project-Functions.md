@@ -1,6 +1,4 @@
-### Project Class - Project Functions
-
-
+## Project Class - Project Functions
 
 
 ### runProject
