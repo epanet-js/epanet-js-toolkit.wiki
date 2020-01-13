@@ -1,4 +1,4 @@
-### Class `Project`
+## Project Class
 
 Create a `Project` object by instancing the `epanetJs.Project` class with a `Workspace` object.
 
@@ -9,6 +9,7 @@ const model = new Project(ws)
 ```
 
 
+### Class Methods
 
 
 |Functions|Description|
