@@ -30,18 +30,18 @@ const model = new Project(ws)
 
 
 ## Project Functions
-These functions are used to manage a project [More...](Project-Functions#runproject)
+These functions are used to manage a project [More...](Project-Functions)
 
 | Function | Description |
 | --- | --- |
-| <a href="Project-Functions#runproject"><code>open</code></a> | Opens an EPANET input file & reads in network data. |
-| <code>close</code> | Closes a project and frees all of its memory. |
-| <code>runProject</code> | Runs a complete EPANET simulation. |
-| <code>init</code> | Initializes an EPANET project. |
-| <code>getCount</code> | Retrieves the number of objects of a given type in a project. |
-| <code>getTitle</code> | Retrieves the title lines of the project. |
-| <code>setTitle</code> | Sets the title lines of the project. |
-| <code>saveInpFile</code> | Saves a project's data to an EPANET-formatted text file. |
+| <a href="Project-Functions#open"><code>open</code></a> | Opens an EPANET input file & reads in network data. |
+| <a href="Project-Functions#close"><code>close</code></a> | Closes a project and frees all of its memory. |
+| <a href="Project-Functions#runProject"><code>runProject</code></a> | Runs a complete EPANET simulation. |
+| <a href="Project-Functions#init"><code>init</code></a> | Initializes an EPANET project. |
+| <a href="Project-Functions#getCount"><code>getCount</code></a> | Retrieves the number of objects of a given type in a project. |
+| <a href="Project-Functions#getTitle"><code>getTitle</code></a> | Retrieves the title lines of the project. |
+| <a href="Project-Functions#setTitle"><code>setTitle</code></a> | Sets the title lines of the project. |
+| <a href="Project-Functions#saveInpFile"><code>saveInpFile</code></a> | Saves a project's data to an EPANET-formatted text file. |
 
 ## Hydraulic Analysis Functions
 These functions are used to perform a hydraulic analysis.
