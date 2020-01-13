@@ -14,16 +14,12 @@ runProject(inputFile: String, reportFile: String, outputFile: String): void
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-| inputFile | <code>String </code> |  |
-| reportFile | <code>String </code> |  |
-| outputFile | <code>String </code> |  |
+| inputFile | <code>String </code> | the name of an existing EPANET-formatted input file. |
+| reportFile | <code>String </code> | the name of a report file to be created (or "" if not needed) |
+| outputFile | <code>String </code> | 	a callback function that takes a character string (char *) as its only parameter. |
 
 
-**Returns**
-
-<code>void</code>
-
-
+Future versions of the epanetJS library will include the ability to attach a callback function similar to the <code>EN_runproject</code> function.
 
 
 ## 
@@ -70,13 +66,9 @@ open(inputFile: String, reportFile: String, outputFile: String): void
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-| inputFile | <code> String</code> |  |
-| reportFile | <code>String </code> |  |
-| outputFile | <code> String</code> |  |
-
-**Returns**
-
-<code>void</code>
+| inputFile | <code> String</code> | 	the name of an existing EPANET-formatted input file. |
+| reportFile | <code>String </code> | the name of a report file to be created (or "" if not needed). |
+| outputFile | <code> String</code> | the name of a binary output file to be created (or "" if not needed). |
 
 
 ## 
@@ -86,20 +78,21 @@ Retrieves the number of objects of a given type in a project.
 
 
 ```typescript
-getCount(obj: CountType): number 
+getCount(obj: CountType): Number 
 ```
 
 **Parameters**
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-| obj | <code>CountType</code> |  |
+| obj | <code>CountType</code> | a type of object to count. |
 
 
 **Returns**
 
-<code>void</code>
+<code>Number</code>
 
+The number of objects of the specified type
 
 ## 
  
@@ -108,21 +101,28 @@ getCount(obj: CountType): number
  
 
 ```typescript
-getTitle(): void
+getTitle(): Object
 ```
-
-**Parameters**
-
-|  Parameter | Type | Description |
-|  --- | --- | --- |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-
 
 **Returns**
 
-<code>void</code>
+<code>Object</code>
 
+```typescript
+{
+    line1: String;
+    line2: String; 
+    line3: String;
+}
+
+```
+
+
+|  Property | Type | Description |
+|  --- | --- | --- |
+| line1 | <code>String</code> | first title line. |
+| line2 | <code>String</code> | second title line. |
+| line3 | <code>String</code> | third title line. |
 
 
 ## 
@@ -139,16 +139,13 @@ setTitle( line1: String, line2: String, line3: String): void
 
 **Parameters**
 
+
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-| line1 | <code>String</code> |  |
-| line2 | <code>String</code> |  |
-| line3 | <code>String</code> |  |
+| line1 | <code>String</code> | first title line. |
+| line2 | <code>String</code> | second title line. |
+| line3 | <code>String</code> | third title line. |
 
-
-**Returns**
-
-<code>void</code>
 
 
 ## 
@@ -166,12 +163,7 @@ saveInpFile( filename: String): void
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-| filename | <code>String </code> |  |
-
-
-**Returns**
-
-<code>void</code>
+| filename | <code>String </code> | he name of the file to create. |
 
 
 
@@ -182,20 +174,9 @@ saveInpFile( filename: String): void
  Closes a project and frees all of its memory. 
 
 
-
 ```typescript
 close(): void
 ```
 
-**Parameters**
-
-|  Parameter | Type | Description |
-|  --- | --- | --- |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-
-
-**Returns**
-
-<code>void</code>
+This function clears all existing data from a project but does not delete the project, so it can be re-used with another set of network data. Use EN_deleteproject to actually delete a project from memory.
 
