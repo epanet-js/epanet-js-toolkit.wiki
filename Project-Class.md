@@ -26,3 +26,15 @@ const model = new Project(ws)
 |Simple Control Functions | These functions are used for working with simple conditional controls|
 |Rule-Based Control Functions | These functions are used for working with rule-based controls|
 |Enumerated Types | These are the toolkit's enumerated types whose members are used as function arguments|
+
+
+
+## Project Functions
+These functions are used to manage a project
+
+| Function | Description |
+| --- | --- |
+| <code>runProject</code> |  Runs a complete EPANET simulation. |
+| <code>init</code> |  Initializes an EPANET project.|
+| <code>open</code> | Opens an EPANET input file & reads in network data.  |
+| <code>getCount</code> | Retrieves the number of objects of a given type in a project. |
