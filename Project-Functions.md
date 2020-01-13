@@ -22,8 +22,7 @@ runProject(rptFile: String, outFile: String, unitType: FlowUnits, headLosstype: 
 ```
 
 
-
-#### Parameters
+**Parameters**
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
@@ -33,6 +32,7 @@ runProject(rptFile: String, outFile: String, unitType: FlowUnits, headLosstype: 
 |  headLosstype | <code>HeadLossType</code> | the choice of head loss formula |
 
 This function should be called immediately after EN_createproject if an EPANET-formatted input file will not be used to supply network data. If the project receives it's network data from an input file then there is no need to call this function.
+
 
 ##
 
