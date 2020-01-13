@@ -8,7 +8,7 @@ const ws = new Workspace()
 ```
 
 
-**Methods**
+### Class Methods
 
 ```typescript
 writeFile(path: string, data: string | ArrayBufferView) 
