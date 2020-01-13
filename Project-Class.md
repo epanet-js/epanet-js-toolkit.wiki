@@ -46,15 +46,16 @@ These functions are used to perform a hydraulic analysis.
 
 | Function | Description |
 | --- | --- |
-| <code>solveH</code> | Runs a complete hydraulic simulation with results for all time periods written to a temporary hydraulics file. |
-| <code>useHydFile</code> | Uses a previously saved binary hydraulics file to supply a project's hydraulics. |
-| <code>openH</code> | Opens a project's hydraulic solver. |
-| <code>initH</code> | Initializes a network prior to running a hydraulic analysis. |
-| <code>runH</code> | Computes a hydraulic solution for the current point in time. |
-| <code>nextH</code> | Determines the length of time until the next hydraulic event occurs in an extended period simulation. |
-| <code>saveH</code> | Transfers a project's hydraulics results from its temporary hydraulics file to its binary output file, where results are only reported at uniform reporting intervals. |
-| <code>saveHydFile</code> | Saves a project's temporary hydraulics file to disk. |
-| <code>closeH</code> | Closes the hydraulic solver freeing all of its allocated memory. |
+| <a href="Hydraulic-Analysis-Functions#solveH"><code>solveH</code></a> | Runs a complete hydraulic simulation with results for all time periods written to a temporary hydraulics file. |
+| <a href="Hydraulic-Analysis-Functions#useHydFile"><code>useHydFile</code></a> | Uses a previously saved binary hydraulics file to supply a project's hydraulics. |
+| <a href="Hydraulic-Analysis-Functions#openH"><code>openH</code></a> | Opens a project's hydraulic solver. |
+| <a href="Hydraulic-Analysis-Functions#initH"><code>initH</code></a> | Initializes a network prior to running a hydraulic analysis. |
+| <a href="Hydraulic-Analysis-Functions#runH"><code>runH</code></a> | Computes a hydraulic solution for the current point in time. |
+| <a href="Hydraulic-Analysis-Functions#nextH"><code>nextH</code></a> | Determines the length of time until the next hydraulic event occurs in an extended period simulation. |
+| <a href="Hydraulic-Analysis-Functions#saveH"><code>saveH</code></a> | Transfers a project's hydraulics results from its temporary hydraulics file to its binary output file, where results are only reported at uniform reporting intervals. |
+| <a href="Hydraulic-Analysis-Functions#saveHydFile"><code>saveHydFile</code></a> | Saves a project's temporary hydraulics file to disk. |
+| <a href="Hydraulic-Analysis-Functions#closeH"><code>closeH</code></a> | Closes the hydraulic solver freeing all of its allocated memory. |
+
 
 ## Water Quality Analysis Functions
 These functions are used to perform a water quality analysis.
