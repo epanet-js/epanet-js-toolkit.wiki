@@ -16,7 +16,7 @@ runProject(inputFile: String, reportFile: String, outputFile: String): void
 |  --- | --- | --- |
 | inputFile | <code>String </code> | the name of an existing EPANET-formatted input file. |
 | reportFile | <code>String </code> | the name of a report file to be created (or "" if not needed) |
-| outputFile | <code>String </code> | 	a callback function that takes a character string (char *) as its only parameter. |
+| outputFile | <code>String </code> | the name of a binary output file to be created (or "" if not needed) |
 
 
 Future versions of the epanetJS library will include the ability to attach a callback function similar to the <code>EN_runproject</code> function.
@@ -163,7 +163,7 @@ saveInpFile( filename: String): void
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-| filename | <code>String </code> | he name of the file to create. |
+| filename | <code>String </code> | the name of the file to create. |
 
 
 
