@@ -1,6 +1,7 @@
 * [Step through the hydraulic simulation](#step-through-the-hydraulic-simulation)
 * [New model builder API](#new-model-builder-api)
 
+## 
 
 ### Step through the hydraulic simulation
 
@@ -39,7 +40,7 @@ model.saveH();
 model.closeH();
 ```
 
-
+## 
 
 ### New model builder API
 
