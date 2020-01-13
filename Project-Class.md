@@ -30,11 +30,11 @@ const model = new Project(ws)
 
 
 ## Project Functions
-These functions are used to manage a project
+These functions are used to manage a project [More...](Project-Functions#runproject)
 
 | Function | Description |
 | --- | --- |
-| <code>open</code> | Opens an EPANET input file & reads in network data. |
+| <a href="Project-Functions#runproject"><code>open</code></a> | Opens an EPANET input file & reads in network data. |
 | <code>close</code> | Closes a project and frees all of its memory. |
 | <code>runProject</code> | Runs a complete EPANET simulation. |
 | <code>init</code> | Initializes an EPANET project. |
@@ -44,6 +44,7 @@ These functions are used to manage a project
 | <code>saveInpFile</code> | Saves a project's data to an EPANET-formatted text file. |
 
 ## Hydraulic Analysis Functions
+These functions are used to perform a hydraulic analysis.
 
 | Function | Description |
 | --- | --- |
@@ -58,6 +59,7 @@ These functions are used to manage a project
 | <code>closeH</code> | Closes the hydraulic solver freeing all of its allocated memory. |
 
 ## Water Quality Analysis Functions
+These functions are used to perform a water quality analysis.
 
 | Function | Description |
 | --- | --- |
@@ -70,6 +72,7 @@ These functions are used to manage a project
 | <code>closeQ</code> | Closes the water quality solver, freeing all of its allocated memory. |
 
 ## Reporting Functions
+These functions are used to report simulation results. 
 
 | Function | Description |
 | --- | --- |
@@ -84,6 +87,7 @@ These functions are used to manage a project
 | <code>getResultIndex</code> | Retrieves the order in which a node or link appears in an output file. |
 
 ## Analysis Options Functions
+These functions are used to get and set analysis options.
 
 | Function | Description |
 | --- | --- |
@@ -98,6 +102,7 @@ These functions are used to manage a project
 | <code>setTimeParameter</code> | Sets the value of a time parameter. |
 
 ## Network Node Functions
+These functions are used for working with network nodes.
 
 | Function | Description |
 | --- | --- |
@@ -115,6 +120,7 @@ These functions are used to manage a project
 | <code>setCoordinates</code> | Sets the (x,y) coordinates of a node. |
 
 ## Nodal Demand Functions
+These functions are used for managing nodal demands.
 
 | Function | Description |
 | --- | --- |
@@ -132,6 +138,7 @@ These functions are used to manage a project
 | <code>setDemandPattern</code> | Sets the index of a time pattern used for one of a node's demand categories. |
 
 ## Network Link Functions
+These functions are used for working with network links. 
 
 | Function | Description |
 | --- | --- |
@@ -155,6 +162,7 @@ These functions are used to manage a project
 | <code>setVertices</code> | Assigns a set of internal vertex points to a link. |
 
 ## Time Pattern Functions
+These functions are used for working with time patterns. 
 
 | Function | Description |
 | --- | --- |
@@ -171,6 +179,7 @@ These functions are used to manage a project
 
 
 ## Data Curve Functions
+These functions are used for working with data curves.
 
 | Function | Description |
 | --- | --- |
@@ -186,6 +195,7 @@ These functions are used to manage a project
 | <code>setCurve</code> | assigns a set of data points to a curve. |
 
 ## Simple Control Functions
+These functions are used for working with simple conditional controls.
 
 | Function | Description |
 | --- | --- |
@@ -195,6 +205,7 @@ These functions are used to manage a project
 | <code>setControl</code> | Sets the properties of an existing simple control. |
 
 ## Rule-Based Control Functions
+These functions are used for working with rule-based controls.
 
 | Function | Description |
 | --- | --- |
