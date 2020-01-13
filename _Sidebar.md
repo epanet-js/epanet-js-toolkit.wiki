@@ -6,6 +6,6 @@
 
 [Project Class](Project-Class)
 
- • [Project Methods](Project-Class#class-methods)
+ • [Project Object Methods](Project-Class#class-methods)
 
 [Enumerated Types](Enumerated-Types)
