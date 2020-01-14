@@ -1,6 +1,6 @@
 
-## Nodal Demand Functions
-These functions are used for managing nodal demands. [More...](Nodal-Demand-Functions)
+## Project Class Nodal Demand Functions
+These functions are used for managing nodal demands.
 
 | Function | Description |
 | --- | --- |
