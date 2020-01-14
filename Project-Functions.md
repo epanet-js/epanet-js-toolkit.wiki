@@ -1,4 +1,16 @@
 ## Project Class - Project Functions
+These functions are used to manage a project.
+
+| Function | Description |
+| --- | --- |
+| <a href="#open"><code>open</code></a> | Opens an EPANET input file & reads in network data. |
+| <a href="#close"><code>close</code></a> | Closes a project and frees all of its memory. |
+| <a href="#runProject"><code>runProject</code></a> | Runs a complete EPANET simulation. |
+| <a href="#init"><code>init</code></a> | Initializes an EPANET project. |
+| <a href="#getCount"><code>getCount</code></a> | Retrieves the number of objects of a given type in a project. |
+| <a href="#getTitle"><code>getTitle</code></a> | Retrieves the title lines of the project. |
+| <a href="#setTitle"><code>setTitle</code></a> | Sets the title lines of the project. |
+| <a href="#saveInpFile"><code>saveInpFile</code></a> | Saves a project's data to an EPANET-formatted text file. |
 
 
 ### runProject
