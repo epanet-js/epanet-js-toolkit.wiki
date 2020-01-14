@@ -37,7 +37,7 @@
 
 Deletion action codes.
 
-These codes are used in EN_deletenode and EN_deletelink to indicate what action should be taken if the node or link being deleted appears in any simple or rule-based controls or if a deleted node has any links connected to it.
+These codes are used in <a href="Network-Node-Functions#deleteNode"><code>deleteNode</code></a> and <a href="Network-Link-Functions#deleteLink"><code>deleteLink</code></a> to indicate what action should be taken if the node or link being deleted appears in any simple or rule-based controls or if a deleted node has any links connected to it.
 
 #### Enumeration Members
 
@@ -51,7 +51,7 @@ These codes are used in EN_deletenode and EN_deletelink to indicate what action 
 
 Analysis convergence statistics.
 
-These statistics report the convergence criteria for the most current hydraulic analysis and the cumulative water quality mass balance error at the current simulation time. They can be retrieved with EN_getstatistic.
+These statistics report the convergence criteria for the most current hydraulic analysis and the cumulative water quality mass balance error at the current simulation time. They can be retrieved with <a href="Reporting-Functions#getStatistic"><code>getStatistic</code></a>.
 
 #### Enumeration Members
 
@@ -70,7 +70,7 @@ These statistics report the convergence criteria for the most current hydraulic 
 
 Simple control types.
 
-These are the different types of simple (single statement) controls that can be applied to network links. They are used as an argument to EN_addcontrol,EN_getcontrol, and EN_setcontrol.
+These are the different types of simple (single statement) controls that can be applied to network links. They are used as an argument to <a href="Simple-Control-Functions#addControl"><code>addControl</code></a>, <a href="Simple-Control-Functions#getControl"><code>getControl</code></a>, and <a href="Simple-Control-Functions#setControl"><code>setControl</code></a>.
 
 #### Enumeration Members
 
@@ -86,7 +86,7 @@ These are the different types of simple (single statement) controls that can be 
 
 Types of objects to count.
 
-These options tell EN_getcount which type of object to count.
+These options tell <a href="Project-Functions#getCount"><code>getCount</code></a> which type of object to count.
 
 #### Enumeration Members
 
@@ -105,7 +105,7 @@ These options tell EN_getcount which type of object to count.
 
 Types of data curves.
 
-These are the different types of physical relationships that a data curve can represent as returned by calling EN_getcurvetype.
+These are the different types of physical relationships that a data curve can represent as returned by calling <a href="Data-Curve-Functions#getCurveType"><code>getCurveType</code></a>.
 
 #### Enumeration Members
 
@@ -123,7 +123,7 @@ These are the different types of physical relationships that a data curve can re
 
 Demand models.
 
-These choices for modeling consumer demands are used with EN_getdemandmodel and EN_setdemandmodel.
+These choices for modeling consumer demands are used with <a href="Nodal-Demand-Functions#getDemandModel"><code>getDemandModel</code></a> and <a href="Nodal-Demand-Functions#setDemandModel"><code>setDemandModel</code></a>.
 
 A demand driven analysis requires that a junction's full demand be supplied in each time period independent of how much pressure is available. A pressure driven analysis makes demand be a power function of pressure, up to the point where the full demand is met.
 
@@ -139,7 +139,7 @@ A demand driven analysis requires that a junction's full demand be supplied in e
 
 Flow units.
 
-These choices for flow units are used with EN_getflowunits and EN_setflowunits. They are also used for the flow units type argument in EN_init. If flow units are expressed in US Customary units ( EN_CFS through EN_AFD ) then all other quantities are in US Customary units. Otherwise they are in metric units.
+These choices for flow units are used with <a href="Analysis-Options-Functions#getFlowUnits"><code>getFlowUnits</code></a> and <a href="Analysis-Options-Functions#setFlowUnits"><code>setFlowUnits</code></a>. They are also used for the flow units type argument in <a href="Project-Functions#init"><code>init</code></a>. If flow units are expressed in US Customary units ( `CFS`, `GPM`, `MGD`, `IMGD`, `AFD` ) then all other quantities are in US Customary units. Otherwise they are in metric units.
 
 #### Enumeration Members
 
@@ -161,7 +161,7 @@ These choices for flow units are used with EN_getflowunits and EN_setflowunits. 
 
 Head loss formulas.
 
-The available choices for the EN_HEADLOSSFORM option in EN_getoption and EN_setoption. They are also used for the head loss type argument in EN_init. Each head loss formula uses a different type of roughness coefficient ( EN_ROUGHNESS ) that can be set with EN_setlinkvalue.
+The available choices for <a href="#LinkProperty"><code>Option.HeadlossForm</code></a> in <a href="Analysis-Options-Functions#getOption"><code>getOption</code></a> and <a href="Analysis-Options-Functions#setOption"><code>setOption</code></a>. They are also used for the head loss type argument in <a href="Project-Functions#init"><code>init</code></a>. Each head loss formula uses a different type of roughness coefficient ( <a href="#LinkProperty"><code>LinkProperty.Roughness</code></a> ) that can be set with <a href="Network-Link-Functions#setLinkValue"><code>setLinkValue</code></a>.
 
 #### Enumeration Members
 
@@ -176,7 +176,7 @@ The available choices for the EN_HEADLOSSFORM option in EN_getoption and EN_seto
 
 Hydraulic initialization options.
 
-These options are used to initialize a new hydraulic analysis when EN_initH is called.
+These options are used to initialize a new hydraulic analysis when <a href="Hydraulic-Analysis-Functions#initH"><code>initH</code></a> is called.
 
 
 
@@ -194,7 +194,7 @@ These options are used to initialize a new hydraulic analysis when EN_initH is c
 
 Link properties.
 
-These link properties are used with EN_getlinkvalue and EN_setlinkvalue. Those marked as read only are computed values that can only be retrieved.
+These link properties are used with <a href="Network-Link-Functions#getLinkValue"><code>getLinkValue</code></a> and <a href="Network-Link-Functions#setLinkValue"><code>setLinkValue</code></a>. Those marked as read only are computed values that can only be retrieved.
 
 #### Enumeration Members
 
@@ -230,7 +230,7 @@ These link properties are used with EN_getlinkvalue and EN_setlinkvalue. Those m
 
 Link status.
 
-One of these values is returned when EN_getlinkvalue is used to retrieve a link's initial status ( EN_INITSTATUS ) or its current status ( EN_STATUS ). These options are also used with EN_setlinkvalue to set values for these same properties.
+One of these values is returned when  <a href="Network-Link-Functions#getLinkValue"><code>getLinkValue</code></a>  is used to retrieve a link's initial status (<a href="#LinkProperty"><code>LinkProperty.InitStatus</code></a> ) or its current status ( <a href="#LinkProperty"><code>LinkProperty.Status</code></a> ). These options are also used with <a href="Network-Link-Functions#setLinkValue"><code>setLinkValue</code></a> to set values for these same properties.
 
 #### Enumeration Members
 
@@ -244,7 +244,7 @@ One of these values is returned when EN_getlinkvalue is used to retrieve a link'
 
 Link types.
 
-These are the different types of links that can be returned by calling EN_getlinktype.
+These are the different types of links that can be returned by calling <a href="Network-Link-Functions#getLinkType"><code>getLinkType</code></a>.
 
 #### Enumeration Members
 
@@ -265,7 +265,7 @@ These are the different types of links that can be returned by calling EN_getlin
 
 Tank mixing models.
 
-These are the different types of models that describe water quality mixing in storage tanks. The choice of model is accessed with the EN_MIXMODEL property of a Tank node using EN_getnodevalue and EN_setnodevalue.
+These are the different types of models that describe water quality mixing in storage tanks. The choice of model is accessed with <a href="#MixModel"><code>NodeProperty.MixModel</code></a> property of a Tank node using <a href="Network-Node-Functions#getNodeValue"><code>getNodeValue</code></a> and <a href="Network-Node-Functions#setNodeValue"><code>setNodeValue</code></a>.
 
 #### Enumeration Members
 
@@ -281,7 +281,7 @@ These are the different types of models that describe water quality mixing in st
 
 Node properties.
 
-These node properties are used with EN_getnodevalue and EN_setnodevalue. Those marked as read only are computed values that can only be retrieved.
+These node properties are used with <a href="Network-Node-Functions#getNodeValue"><code>getNodeValue</code></a> and <a href="Network-Node-Functions#setNodeValue"><code>setNodeValue</code></a>. Those marked as read only are computed values that can only be retrieved.
 
 #### Enumeration Members
 
@@ -320,7 +320,7 @@ These node properties are used with EN_getnodevalue and EN_setnodevalue. Those m
 
 Node Types.
 
-These are the different types of nodes that can be returned by calling EN_getnodetype.
+These are the different types of nodes that can be returned by calling <a href="Network-Node-Functions#getNodeType"><code>getNodeType</code></a>.
 
 #### Enumeration Members
 
@@ -352,7 +352,7 @@ The types of objects that comprise a network model.
 
 Simulation options.
 
-These constants identify the hydraulic and water quality simulation options that are applied on a network-wide basis. They are accessed using the EN_getoption and EN_setoption functions.
+These constants identify the hydraulic and water quality simulation options that are applied on a network-wide basis. They are accessed using the <a href="Analysis-Options-Functions#getOption"><code>getOption</code></a> and <a href="Analysis-Options-Functions#setOption"><code>setOption</code></a> functions.
 
 #### Enumeration Members
 
@@ -386,7 +386,7 @@ These constants identify the hydraulic and water quality simulation options that
 
 Pump states.
 
-One of these codes is returned when EN_getlinkvalue is used to retrieve a pump's current operating state ( EN_PUMP_STATE ). EN_PUMP_XHEAD indicates that the pump has been shut down because it is being asked to deliver more than its shutoff head. EN_PUMP_XFLOW indicates that the pump is being asked to deliver more than its maximum flow.
+One of these codes is returned when <a href="Network-Link-Functions#getLinkValue"><code>getLinkValue</code></a> is used to retrieve a pump's current operating state ( <a href="#LinkProperty"><code>LinkProperty.PumpState</code></a> ). `PumpXHead` indicates that the pump has been shut down because it is being asked to deliver more than its shutoff head. `PumpXFlow` indicates that the pump is being asked to deliver more than its maximum flow.
 
 #### Enumeration Members
 
@@ -402,7 +402,7 @@ One of these codes is returned when EN_getlinkvalue is used to retrieve a pump's
 
 Types of pump curves.
 
-EN_getpumptype returns one of these values when it is called.
+<a href="Network-Link-Functions#getPumpType"><code>getPumpType</code></a> returns one of these values when it is called.
 
 #### Enumeration Members
 
@@ -418,7 +418,7 @@ EN_getpumptype returns one of these values when it is called.
 
 Types of water quality analyses.
 
-These are the different types of water quality analyses that EPANET can run. They are used with EN_getqualinfo, EN_getqualtype, and EN_setqualtype.
+These are the different types of water quality analyses that EPANET can run. They are used with <a href="Analysis-Options-Functions#getQualityInfo"><code>getQualityInfo</code></a>, <a href="Analysis-Options-Functions#getQualityType"><code>getQualityType</code></a>, and <a href="Analysis-Options-Functions#setQualityType"><code>setQualityType</code></a>.
 
 #### Enumeration Members
 
@@ -523,7 +523,7 @@ Limits on the size of character arrays used to store ID names and text messages.
 
 Water quality source types.
 
-These are the different types of external water quality sources that can be assigned to a node's EN_SOURCETYPE property as used by EN_getnodevalue and EN_setnodevalue.
+These are the different types of external water quality sources that can be assigned to a node's property ( see <a href="#NodeProperty"><code>NodeProperty.SourceType</code></a> ) and as used by <a href="Network-Node-Functions#getNodeValue"><code>getNodeValue</code></a> and <a href="Network-Node-Functions#setNodeValue"><code>setNodeValue</code></a>.
 
 #### Enumeration Members
 
@@ -540,7 +540,7 @@ These are the different types of external water quality sources that can be assi
 
 Reporting statistic choices.
 
-These options determine what kind of statistical post-processing should be done on the time series of simulation results generated before they are reported using EN_report. An option can be chosen by using STATISTIC option as the argument to EN_setreport.
+These options determine what kind of statistical post-processing should be done on the time series of simulation results generated before they are reported using <a href="Reporting-Functions#report"><code>report</code></a>. An option can be chosen by using `Statistic` option as the argument to <a href="Reporting-Functions#setReport"><code>setReport</code></a>.
 
 #### Enumeration Members
 
@@ -557,7 +557,7 @@ These options determine what kind of statistical post-processing should be done 
 
 Status reporting levels.
 
-These choices specify the level of status reporting written to a project's report file during a hydraulic analysis. The level is set using the EN_setstatusreport function.
+These choices specify the level of status reporting written to a project's report file during a hydraulic analysis. The level is set using the <a href="Reporting-Functions#setStatusReport"><code>setStatusReport</code></a> function.
 
 #### Enumeration Members
 
@@ -574,7 +574,7 @@ These choices specify the level of status reporting written to a project's repor
 
 Time parameters.
 
-These time-related options are used with EN_gettimeparam andEN_settimeparam. All times are expressed in seconds The parameters marked as read only are computed values that can only be retrieved.
+These time-related options are used with <a href="Analysis-Options-Functions#getTimeParameter"><code>getTimeParameter</code></a> and <a href="Analysis-Options-Functions#setTimeParameter"><code>setTimeParameter</code></a>. All times are expressed in seconds The parameters marked as read only are computed values that can only be retrieved.
 
 #### Enumeration Members
 
