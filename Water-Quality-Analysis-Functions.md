@@ -13,22 +13,84 @@ These functions are used to perform a water quality analysis.
 
 
 
-### Water Quality Analysis Functions
+#### solveQ
+!!Intro!!
 
 ```typescript
-
-solveQ() 
-
-openQ()
-
-initQ(initFlag: InitHydOption.Save | InitHydOption.NoSave) 
-
-runQ(): number 
-
-nextQ(): number 
-
-stepQ(): number 
-
-closeQ() 
-
+solveQ(): void;
 ```
+!!Outro!!
+
+##
+
+
+#### openQ
+!!Intro!!
+
+```typescript
+openQ(): void;
+```
+!!Outro!!
+
+##
+
+#### initQ
+!!Intro!!
+
+```typescript
+initQ(initFlag: InitHydOption.Save | InitHydOption.NoSave): void;
+```
+**Parameters**
+
+|  Parameter | Type | Description |
+|  --- | --- | --- |
+|  | <code> </code> |  |
+
+!!Outro!!
+
+
+##
+
+#### runQ
+!!Intro!!
+
+```typescript
+runQ(): number;
+```
+**Returns**
+
+<code>Number</code>
+!!Explain Return!!
+
+!!Outro!!
+
+##
+
+#### nextQ
+!!Intro!!
+
+```typescript
+nextQ(): number;
+```
+**Returns**
+
+<code>Number</code>
+!!Explain Return!!
+
+!!Outro!!
+
+##
+
+#### stepQ
+!!Intro!!
+
+```typescript
+stepQ(): number;
+```
+**Returns**
+
+<code>Number</code>
+!!Explain Return!!
+
+!!Outro!!
+##
