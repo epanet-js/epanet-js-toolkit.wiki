@@ -94,3 +94,18 @@ stepQ(): number;
 
 !!Outro!!
 ##
+
+
+#### closeQ
+!!Intro!!
+
+```typescript
+closeQ(): void;
+```
+**Returns**
+
+<code>Number</code>
+!!Explain Return!!
+
+!!Outro!!
+##
