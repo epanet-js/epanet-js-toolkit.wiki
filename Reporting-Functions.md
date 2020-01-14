@@ -57,7 +57,7 @@ copyReport(filename: string): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-| filename | <code> </code> | the full path name of the destination file. |
+| filename | <code>String</code> | the full path name of the destination file. |
 
 This function allows toolkit clients to retrieve the contents of a project's report file while the project is still open.
 
