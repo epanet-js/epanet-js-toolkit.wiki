@@ -15,7 +15,9 @@ These functions are used to report simulation results.
 
 
 #### writeLine
-!!Intro!!
+
+Writes a line of text to a project's report file.
+
 
 ```typescript
 writeLine(line: string): void;
@@ -24,24 +26,29 @@ writeLine(line: string): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
-
-!!Outro!!
+| line | <code> String </code> | a text string to write. |
 
 ##
 
 #### report
-!!Intro!!
+
+Writes simulation results in a tabular format to a project's report file.
 
 ```typescript
 report(): void;
 ```
-!!Outro!!
+
+Either a full hydraulic analysis or full hydraulic and water quality analysis must have been run, with results saved to file, before EN_report is called. In the former case, EN_saveH must also be called first to transfer results from the project's intermediate hydraulics file to its output file.
+
+The format of the report is controlled by commands issued with EN_setreport.
 
 ##
 
 #### copyReport
-!!Intro!!
+
+Copies the current contents of a project's report file to another file.
+
+
 
 ```typescript
 copyReport(filename: string): void;
@@ -50,34 +57,46 @@ copyReport(filename: string): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
+| filename | <code> </code> | the full path name of the destination file. |
 
-!!Outro!!
+This function allows toolkit clients to retrieve the contents of a project's report file while the project is still open.
 
 ##
 
 #### clearReport
-!!Intro!!
+Clears the contents of a project's report file.
 
 ```typescript
 clearReport(): void;
 ```
-!!Outro!!
 
 ##
 
 #### resetReport
-!!Intro!!
+
+Resets a project's report options to their default values.
 
 ```typescript
 resetReport(): void;
 ```
-!!Outro!!
+
+After calling this function the default reporting options are in effect. These are:
+
+* no status report
+* no energy report
+* no nodes reported on
+* no links reported on
+* node variables reported to 2 decimal places
+* link variables reported to 2 decimal places (3 for friction factor)
+* node variables reported are elevation, head, pressure, and quality
+* link variables reported are flow, velocity, and head loss.
+
 
 ##
 
 #### setReport
-!!Intro!!
+
+Processes a reporting format command.
 
 ```typescript
 setReport(format: string): void;
@@ -86,14 +105,19 @@ setReport(format: string): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
+| format | <code>String</code> | a report formatting command. |
 
-!!Outro!!
+
+Acceptable report formatting commands are described in the [REPORT] section of the Input File topic.
+
+Formatted results of a simulation can be written to a project's report file using the EN_report function.
 
 ##
 
 #### setStatusReport
-!!Intro!!
+Sets the level of hydraulic status reporting.
+
+
 
 ```typescript
 setStatusReport(level: StatusReport): void;
@@ -102,14 +126,20 @@ setStatusReport(level: StatusReport): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
+| level | <code>StatusReport </code> | a status reporting level code (see EN_StatusReport). |
 
-!!Outro!!
+Status reporting writes changes in the hydraulics status of network elements to a project's report file as a hydraulic simulation unfolds. There are three levels of reporting: EN_NO_REPORT (no status reporting), EN_NORMAL_REPORT (normal reporting) EN_FULL_REPORT (full status reporting).
+
+The full status report contains information at each trial of the solution to the system hydraulic equations at each time step of a simulation. It is useful mainly for debugging purposes.
+
+If many hydraulic analyses will be run in the application it is recommended that status reporting be turned off (level = EN_NO_REPORT).
 
 ##
 
 #### getStatistic
-!!Intro!!
+Retrieves a particular simulation statistic.
+
+
 
 ```typescript
 getStatistic(type: AnalysisStatistic): number;
@@ -118,20 +148,19 @@ getStatistic(type: AnalysisStatistic): number;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
+| type | <code>AnalysisStatistic</code> | the type of statistic to retrieve (see EN_AnalysisStatistic). |
 
 **Returns**
 
 <code>Number</code>
-!!Explain Return!!
+the value of the statistic.
 
-!!Outro!!
 
 ##
 
 
 #### getResultIndex
-!!Intro!!
+Retrieves the order in which a node or link appears in an output file.
 
 ```typescript
 getResultIndex(type: ObjectType.Node | ObjectType.Link, index: number): number;
@@ -140,13 +169,14 @@ getResultIndex(type: ObjectType.Node | ObjectType.Link, index: number): number;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
+| type | <code>ObjectType.Node </code> <code>ObjectType.Link </code> | a type of element (either EN_NODE or EN_LINK). |
+| index | <code>Number</code> | the element's current index (starting from 1). |
 
 **Returns**
 
 <code>Number</code>
-!!Explain Return!!
+the order in which the element's results were written to file.
 
-!!Outro!!
-##
+If the element does not appear in the file then its result index is 0.
+
+This function can be used to correctly retrieve results from an EPANET binary output file after the order of nodes or links in a network's database has been changed due to editing operations.
