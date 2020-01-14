@@ -205,7 +205,7 @@ These link properties are used with <a href="Network-Link-Functions#getLinkValue
 |  Flow | <code>8</code> | Current computed flow rate (read only) |
 |  Headloss | <code>10</code> | Current computed head loss (read only) |
 |  InitSetting | <code>5</code> | Initial pump speed or valve setting. |
-|  InitStatus | <code>4</code> | Initial status (see EN_LinkStatusType) |
+|  InitStatus | <code>4</code> | Initial status (see <a href="#LinkStatusType"><code>LinkStatusType</code></a>) |
 |  KBulk | <code>6</code> | Bulk chemical reaction coefficient. |
 |  KWall | <code>7</code> | Pipe wall chemical reaction coefficient. |
 |  Length | <code>1</code> | Pipe length. |
@@ -218,10 +218,10 @@ These link properties are used with <a href="Network-Link-Functions#getLinkValue
 |  PumpEPat | <code>22</code> | Pump energy price time pattern index. |
 |  PumpHCurve | <code>19</code> | Pump head v. flow curve index. |
 |  PumpPower | <code>18</code> | Pump constant power rating. |
-|  PumpState | <code>16</code> | Current computed pump state (read only) (see EN_PumpStateType) |
+|  PumpState | <code>16</code> | Current computed pump state (read only) (see <a href="#PumpStateType"><code>PumpStateType</code></a>) |
 |  Roughness | <code>2</code> | Pipe roughness coefficient. |
 |  Setting | <code>12</code> | Current link setting. |
-|  Status | <code>11</code> | Current link status (see EN_LinkStatusType) |
+|  Status | <code>11</code> | Current link status (see <a href="#LinkStatusType"><code>LinkStatusType</code></a>) |
 |  Velocity | <code>9</code> | Current computed flow velocity (read only) |
 
 
@@ -301,7 +301,7 @@ These node properties are used with <a href="Network-Node-Functions#getNodeValue
 |  MinLevel | <code>20</code> | Tank minimum level. |
 |  MinVolume | <code>18</code> | Tank minimum volume. |
 |  MixFraction | <code>22</code> | Tank mixing fraction. |
-|  MixModel | <code>15</code> | Tank mixing model (see EN_MixingModel) |
+|  MixModel | <code>15</code> | Tank mixing model (see <a href="#MixingModel"><code>MixingModel</code></a>) |
 |  MixZoneVol | <code>16</code> | Tank mixing zone volume (read only) |
 |  Pattern | <code>2</code> | Primary demand time pattern index. |
 |  Pressure | <code>11</code> | Current computed pressure (read only) |
@@ -309,7 +309,7 @@ These node properties are used with <a href="Network-Node-Functions#getNodeValue
 |  SourceMass | <code>13</code> | Current computed quality source mass inflow (read only) |
 |  SourcePat | <code>6</code> | Quality source pattern index. |
 |  SourceQual | <code>5</code> | Quality source strength. |
-|  SourceType | <code>7</code> | Quality source type (see EN_SourceType) |
+|  SourceType | <code>7</code> | Quality source type (see <a href="#SourceType"><code>SourceType</code></a>) |
 |  TankDiam | <code>17</code> | Tank diameter. |
 |  TankKBulk | <code>23</code> | Tank bulk decay coefficient. |
 |  TankLevel | <code>8</code> | Current computed tank water level (read only) |
@@ -371,7 +371,7 @@ These constants identify the hydraulic and water quality simulation options that
 |  GlobalPattern | <code>10</code> | Index of a global energy price pattern. |
 |  GlobalPrice | <code>9</code> | Global energy price per KWH. |
 |  HeadError | <code>5</code> | Maximum head loss error for hydraulic convergence. |
-|  HeadlossForm | <code>7</code> | Head loss formula (see EN_HeadLossType) |
+|  HeadlossForm | <code>7</code> | Head loss formula (see <a href="#HeadLossType"><code>HeadLossType</code></a>) |
 |  MaxCheck | <code>16</code> | Maximum trials for status checking. |
 |  SpDiffus | <code>18</code> | Specific diffusivity (relative to chlorine at 20 deg C) |
 |  SpGravity | <code>12</code> | Specific gravity. |
@@ -595,5 +595,5 @@ These time-related options are used with <a href="Analysis-Options-Functions#get
 |  ReportStep | <code>5</code> | Reporting time step. |
 |  RuleStep | <code>7</code> | Rule-based control evaluation time step. |
 |  StartTime | <code>10</code> | Simulation starting time of day. |
-|  Statistic | <code>8</code> | Reporting statistic code (see EN_StatisticType) |
+|  Statistic | <code>8</code> | Reporting statistic code (see <a href="#StatisticType"><code>StatisticType</code></a>) |
 
