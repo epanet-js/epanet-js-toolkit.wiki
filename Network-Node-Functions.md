@@ -52,6 +52,7 @@ deleteNode(index: number, actionCode: ActionCodeType): void;
 |  --- | --- | --- |
 |  | <code> </code> |  |
 |  | <code> </code> |  |
+
 !!Outro!!
 
 ##
@@ -110,6 +111,7 @@ setNodeId(index: number, newid: string): void;
 |  --- | --- | --- |
 |  | <code> </code> |  |
 |  | <code> </code> |  |
+
 !!Outro!!
 
 ##
