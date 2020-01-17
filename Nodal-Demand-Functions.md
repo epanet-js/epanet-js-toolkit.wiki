@@ -20,7 +20,7 @@ These functions are used for managing nodal demands.
 
 
 #### addDemand
-!!Intro!!
+appends a new demand to a junction node demands list.
 
 ```typescript
 addDemand(nodeIndex: number, baseDemand: number, demandPattern: string, demandName: string): void;
@@ -29,17 +29,17 @@ addDemand(nodeIndex: number, baseDemand: number, demandPattern: string, demandNa
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
+| nodeIndex | <code>number</code> | the index of a node (starting from 1). |
+| baseDemand | <code>number</code> | the demand's base value. |
+| demandPattern | <code>string</code> | the name of a time pattern used by the demand |
+| demandName | <code>string</code> | the name of the demand's category |
 
-!!Outro!!
+A NULL or blank string can be used for demandPattern and for demandName to indicate that no time pattern or category name is associated with the demand.
 
 ##
 
 #### deleteDemand
-!!Intro!!
+Deletes a demand from a junction node.
 
 ```typescript
 deleteDemand(nodeIndex: number, demandIndex: number): void;
@@ -48,15 +48,14 @@ deleteDemand(nodeIndex: number, demandIndex: number): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
+| nodeIndex | <code> </code> | the index of a node (starting from 1). |
+| demandIndex | <code> </code> | the position of the demand in the node's demands list (starting from 1). |
 
-!!Outro!!
 
 ##
 
 #### getBaseDemand
-!!Intro!!
+Gets the base demand for one of a node's demand categories.
 
 ```typescript
 getBaseDemand(nodeIndex: number, demandIndex: number): number;
@@ -65,19 +64,19 @@ getBaseDemand(nodeIndex: number, demandIndex: number): number;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
+| nodeIndex | <code>number</code> | a node's index (starting from 1). |
+| demandIndex | <code>number</code> | the index of a demand category for the node (starting from 1). |
 
 **Returns**
 
 <code>Number</code>
-!!Explain Return!!
+the category's base demand.
 
-!!Outro!!
+
 ##
 
 #### getDemandIndex
-!!Intro!!
+Retrieves the index of a node's named demand category.
 
 ```typescript
 getDemandIndex(nodeIndex: number, demandName: string): number;
@@ -86,20 +85,19 @@ getDemandIndex(nodeIndex: number, demandName: string): number;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
+| nodeIndex | <code>number</code> | the index of a node (starting from 1) |
+| demandName | <code>string</code> | the name of a demand category for the node |
 
 **Returns**
 
 <code>Number</code>
-!!Explain Return!!
+the index of the demand being sought
 
-!!Outro!!
 
 ##
 
 #### getDemandModel
-!!Intro!!
+Retrieves the type of demand model in use and its parameters.
 
 ```typescript
 getDemandModel(): {
@@ -115,6 +113,10 @@ pexp: number;
 
 ```typescript
 {
+type: DemandModel;
+pmin: number;
+preq: number;
+pexp: number;
 }
 
 ```
@@ -122,14 +124,17 @@ pexp: number;
 
 |  Property | Type | Description |
 |  --- | --- | --- |
-|  | <code></code> | |
+| type | <code>DemandModel</code> | Type of demand model (see EN_DemandModel). |
+| pmin | <code>number</code> | Pressure below which there is no demand. |
+| preq | <code>number</code> | Pressure required to deliver full demand. |
+| pexp | <code>number</code> | Pressure exponent in demand function. |
 
-!!Outro!!
+Parameters pmin, preq, and pexp are only used when the demand model is EN_PDA.
 
 ##
 
 #### getDemandName
-!!Intro!!
+Retrieves the name of a node's demand category.
 
 ```typescript
 getDemandName(nodeIndex: number, demandIndex: number): string;
@@ -138,19 +143,20 @@ getDemandName(nodeIndex: number, demandIndex: number): string;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
+| nodeIndex | <code>number</code> | a node's index (starting from 1). |
+| demandIndex | <code>number</code> | the index of one of the node's demand categories (starting from 1). |
 
 **Returns**
 
-<code>Number</code>
-!!Explain Return!!
+<code>String</code>
+The name of the selected category.
 
-!!Outro!!
+
 ##
 
 #### getDemandPattern
-!!Intro!!
+Retrieves the index of a time pattern assigned to one of a node's demand categories.
+
 
 ```typescript
 getDemandPattern(nodeIndex: number, demandIndex: number): number;
@@ -159,20 +165,21 @@ getDemandPattern(nodeIndex: number, demandIndex: number): number;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
+| nodeIndex | <code>number</code> | the node's index (starting from 1). |
+| demandIndex | <code>number</code> | the index of a demand category for the node (starting from 1). |
 
 **Returns**
 
 <code>Number</code>
-!!Explain Return!!
+the index of the category's time pattern.
 
-!!Outro!!
+A returned pattern index of 0 indicates that no time pattern has been assigned to the demand category.
 
 ##
 
 #### getNumberOfDemands
-!!Intro!!
+Retrieves the number of demand categories for a junction node.
+
 
 ```typescript
 getNumberOfDemands(nodeIndex: number): number;
@@ -181,19 +188,18 @@ getNumberOfDemands(nodeIndex: number): number;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
+| nodeIndex | <code>number</code> | the index of a node (starting from 1). |
 
 **Returns**
 
 <code>Number</code>
-!!Explain Return!!
+the number of demand categories assigned to the node.
 
-!!Outro!!
 
 ##
 
 #### setBaseDemand
-!!Intro!!
+Sets the base demand for one of a node's demand categories.
 
 ```typescript
 setBaseDemand(nodeIndex: number, demandIndex: number, baseDemand: number): void;
@@ -202,16 +208,14 @@ setBaseDemand(nodeIndex: number, demandIndex: number, baseDemand: number): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-
-!!Outro!!
+| nodeIndex | <code>number</code> | a node's index (starting from 1). |
+| demandIndex | <code>number</code> | the index of a demand category for the node (starting from 1). |
+| baseDemand | <code>number</code> | the new base demand for the category. |
 
 ##
 
 #### setDemandModel
-!!Intro!!
+Sets the type of demand model to use and its parameters.
 
 ```typescript
 setDemandModel(type: DemandModel, pmin: number, preq: number, pexp: number): void;
@@ -220,17 +224,23 @@ setDemandModel(type: DemandModel, pmin: number, preq: number, pexp: number): voi
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
+| type | <code>DemandModel</code> | Type of demand model (see EN_DemandModel). |
+| pmin | <code>number</code> | Pressure below which there is no demand. |
+| preq | <code>number</code> | Pressure required to deliver full demand. |
+| pexp | <code>number</code> | Pressure exponent in demand function. |
 
-!!Outro!!
+Set type to EN_DDA for a traditional demand driven analysis (in which case the remaining three parameter values are ignored) or to EN_PDA for a pressure driven analysis. In the latter case a node's demand is computed as:
+
+`Dfull * [ (P - pmin) / (preq - pmin) ] ^ pexp`
+
+where Dfull is the full demand and P is the current pressure.
+
+Setting preq equal to pmin will result in a solution with the smallest amount of demand reductions needed to insure that no node delivers positive demand at a pressure below pmin.
 
 ##
 
 #### setDemandName
-!!Intro!!
+Assigns a name to a node's demand category.
 
 ```typescript
 setDemandName(nodeIndex: number, demandIdx: number, demandName: string): void;
@@ -239,16 +249,15 @@ setDemandName(nodeIndex: number, demandIdx: number, demandName: string): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
+| nodeIndex | <code>number</code> | a node's index (starting from 1). |
+| demandIdx | <code>number</code> | the index of one of the node's demand categories (starting from 1). |
+| demandName | <code>string</code> | the new name assigned to the category. |
 
-!!Outro!!
 
 ##
 
 #### setDemandPattern
-!!Intro!!
+Sets the index of a time pattern used for one of a node's demand categories.
 
 ```typescript
 setDemandPattern(nodeIndex: number, demandIndex: number, patIndex: number): void;
@@ -257,8 +266,8 @@ setDemandPattern(nodeIndex: number, demandIndex: number, patIndex: number): void
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
+| nodeIndex | <code>number</code> | a node's index (starting from 1). |
+| demandIndex | <code>number</code> | the index of one of the node's demand categories (starting from 1). |
+| patIndex | <code>number</code> | the index of the time pattern assigned to the category. |
 
-!!Outro!!
+Specifying a pattern index of 0 indicates that no time pattern is assigned to the demand category.
