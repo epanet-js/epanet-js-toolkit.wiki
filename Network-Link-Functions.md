@@ -36,7 +36,7 @@ addLink(id: string, linkType: LinkType, fromNode: string, toNode: string): numbe
 |  Parameter | Type | Description |
 |  --- | --- | --- |
 | id | <code>string</code> |  the ID name of the link to be added.|
-| linkType | <code>LinkType</code> | The type of link being added (see EN_LinkType) |
+| linkType | <code>LinkType</code> | The type of link being added (see <a href="Enumerated-Types#LinkType"><code>LinkType</code></a>) |
 | fromNode | <code>string</code> | The ID name of the link's starting node. |
 | toNode | <code>string</code> | The ID name of the link's ending node. |
 
@@ -45,7 +45,7 @@ addLink(id: string, linkType: LinkType, fromNode: string, toNode: string): numbe
 <code>Number</code>
 the index of the newly added link.
 
-A new pipe is assigned a diameter of 10 inches (254 mm) and a length of 330 feet (~ 100 meters). Its roughness coefficient depends on the head loss formula in effect (see EN_HeadLossType) as follows:
+A new pipe is assigned a diameter of 10 inches (254 mm) and a length of 330 feet (~ 100 meters). Its roughness coefficient depends on the head loss formula in effect (see <a href="Enumerated-Types#HeadLossType"><code>HeadLossType</code></a>) as follows:
 
 * Hazen-Williams formula: 130
 * Darcy-Weisbach formula: 0.5 millifeet (0.15 mm)
@@ -53,11 +53,11 @@ A new pipe is assigned a diameter of 10 inches (254 mm) and a length of 330 feet
 
 All other pipe properties are set to 0.
 
-A new pump has a status of EN_OPEN, a speed setting of 1, and has no pump curve or power rating assigned to it.
+A new pump has a status of <code>LinkStatusType.Open</code>, a speed setting of 1, and has no pump curve or power rating assigned to it.
 
 A new valve has a diameter of 10 inches (254 mm) and all other properties set to 0.
 
-See EN_LinkProperty.
+See <a href="Enumerated-Types#LinkProperty"><code>LinkProperty</code></a>.
 
 ##
 
@@ -75,7 +75,7 @@ deleteLink(index: number, actionCode: ActionCodeType): void;
 | index | <code>number</code> | the index of the link to be deleted. |
 | actionCode | <code>ActionCodeType</code> | The action taken if any control contains the link. |
 
-If actionCode is EN_UNCONDITIONAL then the link and all simple and rule-based controls that contain it are deleted. If set to EN_CONDITIONAL then the link is not deleted if it appears in any control and error 261 is returned.
+If actionCode is <code>ActionCodeType.Unconditional</code> then the link and all simple and rule-based controls that contain it are deleted. If set to <code>ActionCodeType.Conditional</code> then the link is not deleted if it appears in any control and error 261 is returned.
 
 ##
 
@@ -154,7 +154,7 @@ getLinkType(index: number): LinkType;
 **Returns**
 
 <code>LinkType</code>
-the link's type (see EN_LinkType).
+the link's type (see <a href="Enumerated-Types#LinkType"><code>LinkType</code></a>).
 
 
 ##
@@ -171,7 +171,7 @@ setLinkType(index: number, linkType: LinkType, actionCode: ActionCodeType): numb
 |  Parameter | Type | Description |
 |  --- | --- | --- |
 | index | <code>number</code> | the link's index |
-| linkType | <code>LinkType</code> | the new type to change the link to (see EN_LinkType). |
+| linkType | <code>LinkType</code> | the new type to change the link to (see <a href="Enumerated-Types#LinkType"><code>LinkType</code></a>). |
 | actionCode | <code>ActionCodeType</code> | the action taken if any controls contain the link. |
 
 **Returns**
@@ -179,7 +179,7 @@ setLinkType(index: number, linkType: LinkType, actionCode: ActionCodeType): numb
 <code>Number</code>
 the link's new index after the type change.
 
-If actionCode is EN_UNCONDITIONAL then all simple and rule-based controls that contain the link are deleted when the link's type is changed. If set to EN_CONDITIONAL then the type change is cancelled if the link appears in any control and error 261 is returned.
+If actionCode is <code>ActionCodeType.Unconditional</code> then all simple and rule-based controls that contain the link are deleted when the link's type is changed. If set to <code>ActionCodeType.Conditional</code> then the type change is cancelled if the link appears in any control and error 261 is returned.
 
 
 ##
@@ -253,7 +253,7 @@ getLinkValue(index: number, property: LinkProperty): number;
 |  Parameter | Type | Description |
 |  --- | --- | --- |
 | index | <code>number</code> | a link's index (starting from 1). |
-| property | <code>LinkProperty</code> | the property to retrieve (see EN_LinkProperty). |
+| property | <code>LinkProperty</code> | the property to retrieve (see <a href="Enumerated-Types#LinkProperty"><code>LinkProperty</code></a>). |
 
 **Returns**
 
@@ -276,7 +276,7 @@ setLinkValue(index: number, property: number, value: number): void;
 |  Parameter | Type | Description |
 |  --- | --- | --- |
 | index | <code>number</code> | a link's index. |
-| property | <code>number</code> | the property to set (see EN_LinkProperty). |
+| property | <code>number</code> | the property to set (see <a href="Enumerated-Types#LinkProperty"><code>LinkProperty</code></a>). |
 | value | <code>number</code> | the new value for the property. |
 
 Values are in units that depend on the units used for flow rate (see Measurement Units).
@@ -321,7 +321,7 @@ getPumpType(index: number): PumpType;
 **Returns**
 
 <code>PumpType</code>
-the type of head curve used by the pump (see EN_PumpType).
+the type of head curve used by the pump (see <a href="Enumerated-Types#PumpType"><code>PumpType</code></a>).
 
 
 ##
