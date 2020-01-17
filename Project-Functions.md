@@ -31,7 +31,7 @@ runProject(inputFile: String, reportFile: String, outputFile: String): void
 | outputFile | <code>String </code> | the name of a binary output file to be created (or "" if not needed) |
 
 
-Future versions of the epanetJS library will include the ability to attach a callback function similar to the <code>EN_runproject</code> function.
+Future versions of the epanetJS library will include the ability to attach a callback function similar to the <code>EN_runproject</code> function in `OWA-EPANET`.
 
 
 ## 
@@ -55,8 +55,8 @@ runProject(rptFile: String, outFile: String, unitType: FlowUnits, headLosstype: 
 |  --- | --- | --- |
 |  rptFile | <code>String</code> | 	the name of a report file to be created (or "" if not needed) |
 |  outFile | <code>String</code> |  the name of a binary output file to be created (or "" if not needed).|
-|  unitType | <code>FlowUnits</code> | the choice of flow units  |
-|  headLosstype | <code>HeadLossType</code> | the choice of head loss formula |
+|  unitType | <code>FlowUnits</code> | the choice of flow units  (see <a href="Enumerated-Types#FlowUnits"><code>FlowUnits</code></a>) |
+|  headLosstype | <code>HeadLossType</code> | the choice of head loss formula  (see <a href="Enumerated-Types#HeadLossType"><code>HeadLossType</code></a>)|
 
 This function should be called immediately after EN_createproject if an EPANET-formatted input file will not be used to supply network data. If the project receives it's network data from an input file then there is no need to call this function.
 
