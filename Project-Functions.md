@@ -58,7 +58,7 @@ runProject(rptFile: String, outFile: String, unitType: FlowUnits, headLosstype: 
 |  unitType | <code>FlowUnits</code> | the choice of flow units  (see <a href="Enumerated-Types#FlowUnits"><code>FlowUnits</code></a>) |
 |  headLosstype | <code>HeadLossType</code> | the choice of head loss formula  (see <a href="Enumerated-Types#HeadLossType"><code>HeadLossType</code></a>)|
 
-This function should be called immediately after EN_createproject if an EPANET-formatted input file will not be used to supply network data. If the project receives it's network data from an input file then there is no need to call this function.
+This function should be called immediately after a `Project` object is created if an EPANET-formatted input file will not be used to supply network data. If the project receives it's network data from an input file then there is no need to call this function.
 
 
 ## 
@@ -97,13 +97,12 @@ getCount(obj: CountType): Number
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-| obj | <code>CountType</code> | a type of object to count. |
+| obj | <code>CountType</code> | a type of object to count.   (see <a href="Enumerated-Types#CountType"><code>CountType</code></a>)|
 
 
 **Returns**
 
 <code>Number</code>
-
 The number of objects of the specified type
 
 ## 
@@ -190,5 +189,5 @@ saveInpFile( filename: String): void
 close(): void
 ```
 
-This function clears all existing data from a project but does not delete the project, so it can be re-used with another set of network data. Use EN_deleteproject to actually delete a project from memory.
+This function clears all existing data from a project but does not delete the project, so it can be re-used with another set of network data.
 
