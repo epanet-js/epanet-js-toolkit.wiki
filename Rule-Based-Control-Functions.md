@@ -337,6 +337,7 @@ setting: number;
 |  --- | --- | --- |
 | ruleIndex | <code>number</code> | the rule's index (starting from 1). |
 | actionIndex | <code>number</code> | the index of the ELSE action to retrieve (starting from 1). |
+
 **Returns**
 
 <code>Object</code>
