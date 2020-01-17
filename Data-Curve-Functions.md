@@ -151,7 +151,7 @@ getCurveType(index: number): CurveType;
 **Returns**
 
 <code>CurveType</code>
-the curve's type (see EN_CurveType).
+the curve's type (see <a href="Enumerated-Types#CurveType"><code>CurveType</code></a>).
 
 
 ##
@@ -226,4 +226,4 @@ setCurve(index: number, xValues: number[], yValues: number[]): void;
 | xValues | <code>number[]</code> | an array of new x-values for the curve. |
 | yValues | <code>number[]</code> | an array of new y-values for the curve. |
 
-Use this function to redefine (and resize) a curve all at once; use EN_setcurvevalue to revise a curve's data points one at a time.
+Use this function to redefine (and resize) a curve all at once; use <a href="#setCurveValue"><code>setCurveValue</code></a> to revise a curve's data points one at a time.
