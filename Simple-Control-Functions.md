@@ -10,7 +10,8 @@ These functions are used for working with simple conditional controls.
 
 
 #### addControl
-!!Intro!!
+Adds a new simple control to a project.
+
 
 ```typescript
 addControl(type: ControlType, linkIndex: number, setting: number, nodeIndex: number, level: number): number;
@@ -20,22 +21,23 @@ addControl(type: ControlType, linkIndex: number, setting: number, nodeIndex: num
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
+| type | <code>ControlType</code> | the type of control to add (see EN_ControlType). |
+| linkIndex | <code>number</code> | the index of a link to control (starting from 1). |
+| setting | <code>number</code> | control setting applied to the link. |
+| nodeIndex | <code>number</code> | index of the node used to control the link (0 for EN_TIMER and EN_TIMEOFDAY controls).  |
+| level | <code>number</code> | action level (tank level, junction pressure, or time in seconds) that triggers the control. |
 
 **Returns**
 
 <code>Number</code>
-!!Explain Return!!
+index of the new control.
 
-!!Outro!!
+
 ##
 
 #### deleteControl
-!!Intro!!
+Deletes an existing simple control.
+
 
 ```typescript
 deleteControl(index: number): void;
@@ -45,13 +47,15 @@ deleteControl(index: number): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
+| index | <code>number</code> | the index of the control to delete (starting from 1). |
 
-!!Outro!!
+
 ##
 
 #### getControl
-!!Intro!!
+
+Retrieves the properties of a simple control.
+
 
 ```typescript
 getControl(index: number): {
@@ -67,7 +71,7 @@ level: number;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
+| index | <code>number</code> | the control's index (starting from 1). |
 
 **Returns**
 
@@ -75,6 +79,11 @@ level: number;
 
 ```typescript
 {
+type: ControlType;
+linkIndex: number;
+setting: number;
+nodeIndex: number;
+level: number;
 }
 
 ```
@@ -82,13 +91,18 @@ level: number;
 
 |  Property | Type | Description |
 |  --- | --- | --- |
-|  | <code></code> | |
+| type | <code>ControlType</code> | the type of control to add (see EN_ControlType). |
+| linkIndex | <code>number</code> | the index of a link to control (starting from 1). |
+| setting | <code>number</code> | control setting applied to the link. |
+| nodeIndex | <code>number</code> | index of the node used to control the link (0 for EN_TIMER and EN_TIMEOFDAY controls).  |
+| level | <code>number</code> | action level (tank level, junction pressure, or time in seconds) that triggers the control. |
 
-!!Outro!!
+
 ##
 
 #### setControl
-!!Intro!!
+Sets the properties of an existing simple control.
+
 
 ```typescript
 setControl(index: number, type: ControlType, linkIndex: number, setting: number, nodeIndex: number, level: number): void;
@@ -98,11 +112,10 @@ setControl(index: number, type: ControlType, linkIndex: number, setting: number,
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
+| index | <code>number</code> | the control's index (starting from 1). |
+| type | <code>ControlType</code> | the type of control to add (see EN_ControlType). |
+| linkIndex | <code>number</code> | the index of a link to control (starting from 1). |
+| setting | <code>number</code> | control setting applied to the link. |
+| nodeIndex | <code>number</code> | index of the node used to control the link (0 for EN_TIMER and EN_TIMEOFDAY controls).  |
+| level | <code>number</code> | action level (tank level, junction pressure, or time in seconds) that triggers the control. |
 
-!!Outro!!
