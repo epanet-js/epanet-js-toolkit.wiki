@@ -166,11 +166,11 @@ value: number;
 |  Property | Type | Description |
 |  --- | --- | --- |
 | logop | <code>number</code> | the premise's logical operator ( IF = 1, AND = 2, OR = 3 ). |
-| object | <code>RuleObject</code> | the type of object the premise refers to (see EN_RuleObject). |
+| object | <code>RuleObject</code> | the type of object the premise refers to (see <a href="Enumerated-Types#RuleObject"><code>RuleObject</code></a>). |
 | objIndex | <code>number</code> | the index of the object (e.g. the index of a tank). |
-| variable | <code>RuleVariable</code> | the object's variable being compared (see EN_RuleVariable). |
-| relop | <code>RuleOperator</code> | the premise's comparison operator (see EN_RuleOperator). |
-| status | <code>RuleStatus</code> | the status that the object's status is compared to (see EN_RuleStatus). |
+| variable | <code>RuleVariable</code> | the object's variable being compared (see <a href="Enumerated-Types#RuleVariable"><code>RuleVariable</code></a>). |
+| relop | <code>RuleOperator</code> | the premise's comparison operator (see <a href="Enumerated-Types#RuleOperator"><code>RuleOperator</code></a>). |
+| status | <code>RuleStatus</code> | the status that the object's status is compared to (see <a href="Enumerated-Types#RuleStatus"><code>RuleStatus</code></a>). |
 | value | <code>number</code> | the value that the object's variable is compared to. |
 
 
@@ -190,11 +190,11 @@ setPremise(ruleIndex: number, premiseIndex: number, logop: number, object: RuleO
 | ruleIndex | <code>number </code> | the rule's index (starting from 1). |
 | premiseIndex | <code>number </code> | the position of the premise in the rule's list of premises (starting from 1). |
 | logop | <code>number</code> | the premise's logical operator ( IF = 1, AND = 2, OR = 3 ). |
-| object | <code>RuleObject</code> | the type of object the premise refers to (see EN_RuleObject). |
+| object | <code>RuleObject</code> | the type of object the premise refers to (see <a href="Enumerated-Types#RuleObject"><code>RuleObject</code></a>). |
 | objIndex | <code>number</code> | the index of the object (e.g. the index of a tank). |
-| variable | <code>RuleVariable</code> | the object's variable being compared (see EN_RuleVariable). |
-| relop | <code>RuleOperator</code> | the premise's comparison operator (see EN_RuleOperator). |
-| status | <code>RuleStatus</code> | the status that the object's status is compared to (see EN_RuleStatus). |
+| variable | <code>RuleVariable</code> | the object's variable being compared (see <a href="Enumerated-Types#RuleVariable"><code>RuleVariable</code></a>). |
+| relop | <code>RuleOperator</code> | the premise's comparison operator (see <a href="Enumerated-Types#RuleOperator"><code>RuleOperator</code></a>). |
+| status | <code>RuleStatus</code> | the status that the object's status is compared to (see <a href="Enumerated-Types#RuleStatus"><code>RuleStatus</code></a>). |
 | value | <code>number</code> | the value that the object's variable is compared to. |
 
 
@@ -233,7 +233,7 @@ setPremiseStatus(ruleIndex: number, premiseIndex: number, status: RuleStatus): v
 |  --- | --- | --- |
 | ruleIndex | <code>number</code> | the rule's index (starting from 1). |
 | premiseIndex | <code>number</code> | the premise's index (starting from 1). |
-| status | <code>RuleStatus</code> | 	the status that the premise's object status is compared to (see EN_RuleStatus). |
+| status | <code>RuleStatus</code> | 	the status that the premise's object status is compared to (see <a href="Enumerated-Types#RuleStatus"><code>RuleStatus</code></a>). |
 
 
 ##
@@ -292,7 +292,7 @@ setting: number;
 |  Property | Type | Description |
 |  --- | --- | --- |
 | linkIndex | <code>number</code> | the index of the link in the action (starting from 1). |
-| status | <code>RuleStatus</code> | the status assigned to the link (see EN_RuleStatus) |
+| status | <code>RuleStatus</code> | the status assigned to the link (see <a href="Enumerated-Types#RuleStatus"><code>RuleStatus</code></a>)|
 | setting | <code>number</code> | the value assigned to the link's setting. |
 
 
@@ -312,7 +312,7 @@ setThenAction(ruleIndex: number, actionIndex: number, linkIndex: number, status:
 | ruleIndex | <code> number</code> | the rule's index (starting from 1). |
 | actionIndex | <code>number </code> | the index of the THEN action to modify (starting from 1). |
 | linkIndex | <code> number</code> | the index of the link in the action. |
-| status | <code>RuleStatus </code> | the new status assigned to the link (see EN_RuleStatus). |
+| status | <code>RuleStatus </code> | the new status assigned to the link (see <a href="Enumerated-Types#RuleStatus"><code>RuleStatus</code></a>). |
 | setting | <code>number </code> | the new value assigned to the link's setting. |
 
 
@@ -353,7 +353,7 @@ setting: number;
 |  Property | Type | Description |
 |  --- | --- | --- |
 | linkIndex | <code>number</code> | the index of the link in the action (starting from 1). |
-| status | <code>RuleStatus</code> | the status assigned to the link (see EN_RuleStatus) |
+| status | <code>RuleStatus</code> | the status assigned to the link (see <a href="Enumerated-Types#RuleStatus"><code>RuleStatus</code></a>) |
 | setting | <code>number</code> | the value assigned to the link's setting. |
 
 
@@ -373,7 +373,7 @@ setElseAction(ruleIndex: number, actionIndex: number, linkIndex: number, status:
 | ruleIndex | <code>number</code> | the rule's index (starting from 1). |
 | actionIndex | <code>number</code> | the index of the ELSE action being modified (starting from 1). |
 | linkIndex | <code>number</code> | the index of the link in the action (starting from 1). |
-| status | <code>RuleStatus</code> | the status assigned to the link (see EN_RuleStatus) |
+| status | <code>RuleStatus</code> | the status assigned to the link (see <a href="Enumerated-Types#RuleStatus"><code>RuleStatus</code></a>)|
 | setting | <code>number</code> | the value assigned to the link's setting. |
 
 
