@@ -177,7 +177,8 @@ value: number;
 ##
 
 #### setPremise
-!!Intro!!
+Sets the properties of a premise in a rule-based control.
+
 
 ```typescript
 setPremise(ruleIndex: number, premiseIndex: number, logop: number, object: RuleObject, objIndex: number, variable: RuleVariable, relop: RuleOperator, status: RuleStatus, value: number): void;
@@ -360,7 +361,8 @@ setting: number;
 ##
 
 #### setElseAction
-!!Intro!!
+Sets the properties of an ELSE action in a rule-based control.
+
 
 ```typescript
 setElseAction(ruleIndex: number, actionIndex: number, linkIndex: number, status: RuleStatus, setting: number): void;
