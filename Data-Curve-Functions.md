@@ -19,7 +19,7 @@ These functions are used for working with data curves.
 
 
 #### addCurve
-!!Intro!!
+Adds a new data curve to a project.
 
 ```typescript
 addCurve(id: string): void;
@@ -29,13 +29,16 @@ addCurve(id: string): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
+| id | <code>string</code> | The ID name of the curve to be added. |
 
-!!Outro!!
+The new curve contains a single data point (1.0, 1.0).
+
+
 ##
 
 #### deleteCurve
-!!Intro!!
+Deletes a data curve from a project.
+
 
 ```typescript
 deleteCurve(index: number): void;
@@ -45,13 +48,13 @@ deleteCurve(index: number): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
+| index | <code>number</code> | the data curve's index (starting from 1). |
 
-!!Outro!!
+
 ##
 
 #### getCurveIndex
-!!Intro!!
+Retrieves the index of a curve given its ID name.
 
 ```typescript
 getCurveIndex(id: string): number;
@@ -61,18 +64,19 @@ getCurveIndex(id: string): number;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
+| id | <code>string</code> | the ID name of a curve. |
 
 **Returns**
 
 <code>Number</code>
-!!Explain Return!!
+The curve's index (starting from 1).
 
-!!Outro!!
+
 ##
 
 #### getCurveId
-!!Intro!!
+Retrieves the ID name of a curve given its index.
+
 
 ```typescript
 getCurveId(index: number): string;
@@ -82,18 +86,18 @@ getCurveId(index: number): string;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
+| index | <code>number</code> | a curve's index (starting from 1). |
 
 **Returns**
 
 <code>Number</code>
-!!Explain Return!!
+the curve's ID name.
 
-!!Outro!!
+
 ##
 
 #### setCurveId
-!!Intro!!
+Changes the ID name of a data curve given its index.
 
 ```typescript
 setCurveId(index: number, id: string): void;
@@ -103,14 +107,14 @@ setCurveId(index: number, id: string): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
+| index | <code>number</code> | a data curve index (starting from 1). |
+| id | <code>string</code> | the data curve's new ID name. |
 
-!!Outro!!
+
 ##
 
 #### getCurveLenth
-!!Intro!!
+Retrieves the number of points in a curve.
 
 ```typescript
 getCurveLenth(index: number): number;
@@ -120,18 +124,19 @@ getCurveLenth(index: number): number;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
+| index | <code>number</code> | a curve's index (starting from 1). |
 
 **Returns**
 
 <code>Number</code>
-!!Explain Return!!
+The number of data points assigned to the curve.
 
-!!Outro!!
+
 ##
 
 #### getCurveType
-!!Intro!!
+Retrieves a curve's type.
+
 
 ```typescript
 getCurveType(index: number): CurveType;
@@ -141,18 +146,18 @@ getCurveType(index: number): CurveType;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
+| index | <code>number</code> | a curve's index (starting from 1). |
 
 **Returns**
 
-<code>Number</code>
-!!Explain Return!!
+<code>CurveType</code>
+the curve's type (see EN_CurveType).
 
-!!Outro!!
+
 ##
 
 #### getCurveValue
-!!Intro!!
+Retrieves the value of a single data point for a curve.
 
 ```typescript
 getCurveValue(curveIndex: number, pointIndex: number): {
@@ -165,8 +170,8 @@ y: number;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
+| curveIndex | <code>number</code> | a curve's index (starting from 1). |
+| pointIndex | <code>number</code> | the index of a point on the curve (starting from 1). |
 
 **Returns**
 
@@ -174,20 +179,22 @@ y: number;
 
 ```typescript
 {
+x: number;
+y: number;
 }
 
 ```
 
-
 |  Property | Type | Description |
 |  --- | --- | --- |
-|  | <code></code> | |
+| x | <code>number</code> | the point's x-value. |
+| y | <code>number</code> | the point's y-value.|
 
-!!Outro!!
+
 ##
 
 #### setCurveValue
-!!Intro!!
+Sets the value of a single data point for a curve.
 
 ```typescript
 setCurveValue(curveIndex: number, pointIndex: number, x: number, y: number): void;
@@ -197,17 +204,15 @@ setCurveValue(curveIndex: number, pointIndex: number, x: number, y: number): voi
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-
-!!Outro!!
+| curveIndex | <code>number</code> | a curve's index (starting from 1). |
+| pointIndex | <code>number</code> | the index of a point on the curve (starting from 1). |
+| x | <code>number</code> | the point's new x-value. |
+| y | <code>number</code> | the point's new y-value. |
 
 ##
 
 #### setCurve
-!!Intro!!
+Assigns a set of data points to a curve.
 
 ```typescript
 setCurve(index: number, xValues: number[], yValues: number[]): void;
@@ -217,8 +222,8 @@ setCurve(index: number, xValues: number[], yValues: number[]): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
+| index | <code> </code> | a curve's index (starting from 1). |
+| xValues | <code>number[]</code> | an array of new x-values for the curve. |
+| yValues | <code>number[]</code> | an array of new y-values for the curve. |
 
-!!Outro!!
+Use this function to redefine (and resize) a curve all at once; use EN_setcurvevalue to revise a curve's data points one at a time.
