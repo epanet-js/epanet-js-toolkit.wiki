@@ -22,7 +22,8 @@ These functions are used for working with rule-based controls.
 
 
 #### addRule
-!!Intro!!
+Adds a new rule-based control to a project.
+
 
 ```typescript
 addRule(rule: string): void;
@@ -32,13 +33,16 @@ addRule(rule: string): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
+| rule | <code>rule</code> | text of the rule following the format used in an EPANET input file. |
 
-!!Outro!!
+Consult the [RULES] section of the Input File topic to learn about a rule's format. Each clause of the rule must end with a newline character \n.
+
+
 ##
 
 #### deleteRule
-!!Intro!!
+Deletes an existing rule-based control.
+
 
 ```typescript
 deleteRule(index: number): void;
@@ -48,13 +52,14 @@ deleteRule(index: number): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
+| index | <code>number</code> | the index of the rule to be deleted (starting from 1). |
 
-!!Outro!!
+
 ##
 
 #### getRule
-!!Intro!!
+Retrieves summary information about a rule-based control.
+
 
 ```typescript
 getRule(index: number): {
@@ -69,7 +74,7 @@ priority: number;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
+| index | <code>number</code> | the rule's index (starting from 1). |
 
 **Returns**
 
@@ -77,6 +82,10 @@ priority: number;
 
 ```typescript
 {
+premiseCount: number;
+thenActionCount: number;
+elseActionCount: number;
+priority: number;
 }
 
 ```
@@ -84,13 +93,16 @@ priority: number;
 
 |  Property | Type | Description |
 |  --- | --- | --- |
-|  | <code></code> | |
+| premiseCount | <code></code> | number of premises in the rule's IF section. |
+| thenActionCount | <code></code> | number of actions in the rule's THEN section. |
+| elseActionCount | <code></code> | number of actions in the rule's ELSE section. |
+| priority | <code></code> | the rule's priority value. |
 
-!!Outro!!
+
 ##
 
 #### getRuleId
-!!Intro!!
+Gets the ID name of a rule-based control given its index.
 
 ```typescript
 getRuleId(index: number): string;
@@ -100,18 +112,19 @@ getRuleId(index: number): string;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
+| index | <code>number</code> | the rule's index (starting from 1). |
 
 **Returns**
 
-<code>Number</code>
-!!Explain Return!!
+<code>string</code>
+the rule's ID name.
 
-!!Outro!!
+
 ##
 
 #### getPremise
-!!Intro!!
+Gets the properties of a premise in a rule-based control.
+
 
 ```typescript
 getPremise(ruleIndex: number, premiseIndex: number): {
@@ -129,8 +142,8 @@ value: number;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
+| ruleIndex | <code>number </code> | the rule's index (starting from 1). |
+| premiseIndex | <code>number </code> | the position of the premise in the rule's list of premises (starting from 1). |
 
 **Returns**
 
@@ -138,6 +151,13 @@ value: number;
 
 ```typescript
 {
+logop: number;
+object: RuleObject;
+objIndex: number;
+variable: RuleVariable;
+relop: RuleOperator;
+status: RuleStatus;
+value: number;
 }
 
 ```
@@ -145,9 +165,15 @@ value: number;
 
 |  Property | Type | Description |
 |  --- | --- | --- |
-|  | <code></code> | |
+| logop | <code>number</code> | the premise's logical operator ( IF = 1, AND = 2, OR = 3 ). |
+| object | <code>RuleObject</code> | the type of object the premise refers to (see EN_RuleObject). |
+| objIndex | <code>number</code> | the index of the object (e.g. the index of a tank). |
+| variable | <code>RuleVariable</code> | the object's variable being compared (see EN_RuleVariable). |
+| relop | <code>RuleOperator</code> | the premise's comparison operator (see EN_RuleOperator). |
+| status | <code>RuleStatus</code> | the status that the object's status is compared to (see EN_RuleStatus). |
+| value | <code>number</code> | the value that the object's variable is compared to. |
 
-!!Outro!!
+
 ##
 
 #### setPremise
@@ -161,21 +187,22 @@ setPremise(ruleIndex: number, premiseIndex: number, logop: number, object: RuleO
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
+| ruleIndex | <code>number </code> | the rule's index (starting from 1). |
+| premiseIndex | <code>number </code> | the position of the premise in the rule's list of premises (starting from 1). |
+| logop | <code>number</code> | the premise's logical operator ( IF = 1, AND = 2, OR = 3 ). |
+| object | <code>RuleObject</code> | the type of object the premise refers to (see EN_RuleObject). |
+| objIndex | <code>number</code> | the index of the object (e.g. the index of a tank). |
+| variable | <code>RuleVariable</code> | the object's variable being compared (see EN_RuleVariable). |
+| relop | <code>RuleOperator</code> | the premise's comparison operator (see EN_RuleOperator). |
+| status | <code>RuleStatus</code> | the status that the object's status is compared to (see EN_RuleStatus). |
+| value | <code>number</code> | the value that the object's variable is compared to. |
 
-!!Outro!!
 
 ##
 
 #### setPremiseIndex
-!!Intro!!
+Sets the index of an object in a premise of a rule-based control.
+
 
 ```typescript
 setPremiseIndex(ruleIndex: number, premiseIndex: number, objIndex: number): void;
@@ -185,15 +212,16 @@ setPremiseIndex(ruleIndex: number, premiseIndex: number, objIndex: number): void
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
+| ruleIndex | <code>number</code> | the rule's index (starting from 1). |
+| premiseIndex | <code>number</code> | the premise's index (starting from 1). |
+| objIndex | <code>number</code> | the index of the premise's object (e.g. the index of a tank). |
 
-!!Outro!!
+
 ##
 
 #### setPremiseStatus
-!!Intro!!
+Sets the status being compared to in a premise of a rule-based control.
+
 
 ```typescript
 setPremiseStatus(ruleIndex: number, premiseIndex: number, status: RuleStatus): void;
@@ -203,15 +231,16 @@ setPremiseStatus(ruleIndex: number, premiseIndex: number, status: RuleStatus): v
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
+| ruleIndex | <code>number</code> | the rule's index (starting from 1). |
+| premiseIndex | <code>number</code> | the premise's index (starting from 1). |
+| status | <code>RuleStatus</code> | 	the status that the premise's object status is compared to (see EN_RuleStatus). |
 
-!!Outro!!
+
 ##
 
 #### setPremiseValue
-!!Intro!!
+Sets the value in a premise of a rule-based control.
+
 
 ```typescript
 setPremiseValue(ruleIndex: number, premiseIndex: number, value: number): void;
@@ -221,15 +250,15 @@ setPremiseValue(ruleIndex: number, premiseIndex: number, value: number): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
+| ruleIndex | <code>number</code> | the rule's index (starting from 1). |
+| premiseIndex | <code>number</code> | the premise's index (starting from 1). |
+| value | <code>number</code> | The value that the premise's variable is compared to. |
 
-!!Outro!!
+
 ##
 
 #### getThenAction
-!!Intro!!
+Gets the properties of a THEN action in a rule-based control.
 
 ```typescript
 getThenAction(ruleIndex: number, actionIndex: number): {
@@ -243,8 +272,8 @@ setting: number;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
+| ruleIndex | <code>number</code> | the rule's index (starting from 1). |
+| actionIndex | <code>number</code> | the index of the THEN action to retrieve (starting from 1). |
 
 **Returns**
 
@@ -252,6 +281,9 @@ setting: number;
 
 ```typescript
 {
+linkIndex: number;
+status: RuleStatus;
+setting: number;
 }
 
 ```
@@ -259,13 +291,15 @@ setting: number;
 
 |  Property | Type | Description |
 |  --- | --- | --- |
-|  | <code></code> | |
+| linkIndex | <code>number</code> | the index of the link in the action (starting from 1). |
+| status | <code>RuleStatus</code> | the status assigned to the link (see EN_RuleStatus) |
+| setting | <code>number</code> | the value assigned to the link's setting. |
 
-!!Outro!!
+
 ##
 
 #### setThenAction
-!!Intro!!
+Sets the properties of a THEN action in a rule-based control.
 
 ```typescript
 setThenAction(ruleIndex: number, actionIndex: number, linkIndex: number, status: RuleStatus, setting: number): void;
@@ -275,17 +309,18 @@ setThenAction(ruleIndex: number, actionIndex: number, linkIndex: number, status:
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
+| ruleIndex | <code> number</code> | the rule's index (starting from 1). |
+| actionIndex | <code>number </code> | the index of the THEN action to modify (starting from 1). |
+| linkIndex | <code> number</code> | the index of the link in the action. |
+| status | <code>RuleStatus </code> | the new status assigned to the link (see EN_RuleStatus). |
+| setting | <code>number </code> | the new value assigned to the link's setting. |
 
-!!Outro!!
+
 ##
 
 #### getElseAction
-!!Intro!!
+Sets the properties of an ELSE action in a rule-based control.
+
 
 ```typescript
 getElseAction(ruleIndex: number, actionIndex: number): {
@@ -299,15 +334,17 @@ setting: number;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-
+| ruleIndex | <code>number</code> | the rule's index (starting from 1). |
+| actionIndex | <code>number</code> | the index of the ELSE action to retrieve (starting from 1). |
 **Returns**
 
 <code>Object</code>
 
 ```typescript
 {
+linkIndex: number;
+status: RuleStatus;
+setting: number;
 }
 
 ```
@@ -315,9 +352,11 @@ setting: number;
 
 |  Property | Type | Description |
 |  --- | --- | --- |
-|  | <code></code> | |
+| linkIndex | <code>number</code> | the index of the link in the action (starting from 1). |
+| status | <code>RuleStatus</code> | the status assigned to the link (see EN_RuleStatus) |
+| setting | <code>number</code> | the value assigned to the link's setting. |
 
-!!Outro!!
+
 ##
 
 #### setElseAction
@@ -331,17 +370,18 @@ setElseAction(ruleIndex: number, actionIndex: number, linkIndex: number, status:
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
+| ruleIndex | <code>number</code> | the rule's index (starting from 1). |
+| actionIndex | <code>number</code> | the index of the ELSE action being modified (starting from 1). |
+| linkIndex | <code>number</code> | the index of the link in the action (starting from 1). |
+| status | <code>RuleStatus</code> | the status assigned to the link (see EN_RuleStatus) |
+| setting | <code>number</code> | the value assigned to the link's setting. |
 
-!!Outro!!
+
 ##
 
 #### setRulePriority
-!!Intro!!
+Sets the priority of a rule-based control.
+
 
 ```typescript
 setRulePriority(index: number, priority: number): void;
@@ -351,7 +391,5 @@ setRulePriority(index: number, priority: number): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-
-!!Outro!!
+| index | <code>number</code> | the rule's index (starting from 1). |
+| priority | <code>number</code> | the priority value assigned to the rule. |
