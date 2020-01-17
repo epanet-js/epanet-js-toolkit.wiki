@@ -38,9 +38,9 @@ Writes simulation results in a tabular format to a project's report file.
 report(): void;
 ```
 
-Either a full hydraulic analysis or full hydraulic and water quality analysis must have been run, with results saved to file, before EN_report is called. In the former case, EN_saveH must also be called first to transfer results from the project's intermediate hydraulics file to its output file.
+Either a full hydraulic analysis or full hydraulic and water quality analysis must have been run, with results saved to file, before `report` is called. In the former case, <a href="Hydraulic-Analysis-Functions#saveH"><code>saveH</code></a> must also be called first to transfer results from the project's intermediate hydraulics file to its output file.
 
-The format of the report is controlled by commands issued with EN_setreport.
+The format of the report is controlled by commands issued with <a href="#setreport"><code>setreport</code></a>.
 
 ##
 
@@ -110,7 +110,7 @@ setReport(format: string): void;
 
 Acceptable report formatting commands are described in the [REPORT] section of the Input File topic.
 
-Formatted results of a simulation can be written to a project's report file using the EN_report function.
+Formatted results of a simulation can be written to a project's report file using the <a href="#report"><code>report</code></a> function.
 
 ##
 
@@ -126,13 +126,13 @@ setStatusReport(level: StatusReport): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-| level | <code>StatusReport </code> | a status reporting level code (see EN_StatusReport). |
+| level | <code>StatusReport </code> | a status reporting level code   (see <a href="Enumerated-Types#StatusReport"><code>StatusReport</code></a>). |
 
-Status reporting writes changes in the hydraulics status of network elements to a project's report file as a hydraulic simulation unfolds. There are three levels of reporting: EN_NO_REPORT (no status reporting), EN_NORMAL_REPORT (normal reporting) EN_FULL_REPORT (full status reporting).
+Status reporting writes changes in the hydraulics status of network elements to a project's report file as a hydraulic simulation unfolds. There are three levels of reporting: <code>StatusReport.NoReport</code> (no status reporting), <code>StatusReport.NormalReport</code> (normal reporting) <code>StatusReport.FullReport</code> (full status reporting).
 
 The full status report contains information at each trial of the solution to the system hydraulic equations at each time step of a simulation. It is useful mainly for debugging purposes.
 
-If many hydraulic analyses will be run in the application it is recommended that status reporting be turned off (level = EN_NO_REPORT).
+If many hydraulic analyses will be run in the application it is recommended that status reporting be turned off (level = <code>StatusReport.NoReport</code>).
 
 ##
 
@@ -148,7 +148,7 @@ getStatistic(type: AnalysisStatistic): number;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-| type | <code>AnalysisStatistic</code> | the type of statistic to retrieve (see EN_AnalysisStatistic). |
+| type | <code>AnalysisStatistic</code> | the type of statistic to retrieve   (see <a href="Enumerated-Types#AnalysisStatistic"><code>AnalysisStatistic</code></a>). |
 
 **Returns**
 
@@ -169,7 +169,7 @@ getResultIndex(type: ObjectType.Node | ObjectType.Link, index: number): number;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-| type | <code>ObjectType.Node </code> <code>ObjectType.Link </code> | a type of element (either EN_NODE or EN_LINK). |
+| type | <code>ObjectType.Node</code> <code>ObjectType.Link</code> | a type of element (either <code>ObjectType.Node</code> or <code>ObjectType.Link</code>). |
 | index | <code>Number</code> | the element's current index (starting from 1). |
 
 **Returns**
