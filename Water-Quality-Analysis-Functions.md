@@ -20,9 +20,9 @@ Runs a complete water quality simulation with results at uniform reporting inter
 solveQ(): void;
 ```
 
-A hydraulic analysis must have been run and saved to a hydraulics file before calling EN_solveQ. This function will not allow one to examine intermediate water quality results as they are generated. It can be followed by a call to EN_report to write all hydraulic and water quality results to a formatted report file.
+A hydraulic analysis must have been run and saved to a hydraulics file before calling `solveQ`. This function will not allow one to examine intermediate water quality results as they are generated. It can be followed by a call to <a href="Reporting-Functions#report"><code>report</code></a> to write all hydraulic and water quality results to a formatted report file.
 
-One can instead use the EN_openQ - EN_initQ - EN_runQ - EN_nextQ - EN_closeQ sequence to gain access to water quality results at intermediate time periods.
+One can instead use the <a href="#openQ"><code>openQ</code></a> - <a href="#initQ"><code>initQ</code></a> - <a href="#runQ"><code>runQ</code></a> - <a href="#nextQ"><code>nextQ</code></a> - <a href="#closeQ"><code>closeQ</code></a> sequence to gain access to water quality results at intermediate time periods.
 
 ##
 
@@ -35,9 +35,9 @@ Opens a project's water quality solver.
 openQ(): void;
 ```
 
-Call EN_openQ prior to running the first water quality analysis using an EN_initQ - EN_runQ - EN_nextQ (or EN_stepQ) sequence. Multiple water quality analyses can be made before calling EN_closeQ to close the water quality solver.
+Call EN_openQ prior to running the first water quality analysis using an <a href="#initQ"><code>initQ</code></a> - <a href="#runQ"><code>runQ</code></a> - <a href="#nextQ"><code>nextQ</code></a> (or <a href="#stepQ"><code>stepQ</code></a>) sequence. Multiple water quality analyses can be made before calling <a href="#closeQ"><code>closeQ</code></a> to close the water quality solver.
 
-Do not call this function if a complete water quality analysis will be made using EN_solveQ.
+Do not call this function if a complete water quality analysis will be made using <a href="#solveQ"><code>solveQ</code></a>.
 
 
 
@@ -55,14 +55,14 @@ initQ(initFlag: InitHydOption.Save | InitHydOption.NoSave): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-| initFlag | <code>InitHydOption.Save </code> <code>InitHydOption.NoSave </code> | set to EN_SAVE (1) if results are to be saved to the project's binary output file, or to EN_NOSAVE (0) if not. |
+| initFlag | <code>InitHydOption.Save </code> <code>InitHydOption.NoSave </code> | set to <code>InitHydOption.Save</code> if results are to be saved to the project's binary output file, or to <code>InitHydOption.NoSave </code> if not.   (see <a href="Enumerated-Types#InitHydOption"><code>InitHydOption</code></a>)|
 
 
-Call EN_initQ prior to running a water quality analysis using EN_runQ in conjunction with either EN_nextQ or EN_stepQ.
+Call `initQ` prior to running a water quality analysis using <a href="#runQ"><code>runQ</code></a> in conjunction with either <a href="#nextQ"><code>nextQ</code></a> or <a href="#stepQ"><code>stepQ</code></a>.
 
-EN_openQ must have been called prior to calling EN_initQ.
+<a href="#openQ"><code>openQ</code></a> must have been called prior to calling `initQ`.
 
-Do not call EN_initQ if a complete water quality analysis will be made using EN_solveQ.
+Do not call `initQ` if a complete water quality analysis will be made using <a href="#solveQ"><code>solveQ</code></a>.
 
 ##
 
