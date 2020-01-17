@@ -29,14 +29,14 @@ addNode(id: string, nodeType: NodeType): number;
 |  Parameter | Type | Description |
 |  --- | --- | --- |
 | id | <code>string</code> | the ID name of the node to be added. |
-| nodeType | <code>NodeType</code> | the type of node being added (see EN_NodeType) |
+| nodeType | <code>NodeType</code> | the type of node being added (see <a href="Enumerated-Types#NodeType"><code>NodeType</code></a>) |
 
 **Returns**
 
 <code>Number</code>
 the index of the newly added node
 
-When a new node is created all of its properties (see EN_NodeProperty) are set to 0.
+When a new node is created all of its properties (see <a href="Enumerated-Types#NodeProperty"><code>NodeProperty</code></a>) are set to 0.
 
 
 ##
@@ -54,7 +54,7 @@ deleteNode(index: number, actionCode: ActionCodeType): void;
 | index | <code>number</code> | the index of the node to be deleted. |
 | actionCode | <code>ActionCodeType</code> | the action taken if any control contains the node and its links. |
 
-If actionCode is EN_UNCONDITIONAL then the node, its incident links and all simple and rule-based controls that contain them are deleted. If set to EN_CONDITIONAL then the node is not deleted if it or its incident links appear in any controls and error code 261 is returned.
+If actionCode is <code>ActionCodeType.Unconditional</code> then the node, its incident links and all simple and rule-based controls that contain them are deleted. If set to <code>ActionCodeType.Conditional</code> then the node is not deleted if it or its incident links appear in any controls and error code 261 is returned.
 
 ##
 
@@ -129,7 +129,7 @@ getNodeType(index: number): NodeType;
 **Returns**
 
 <code>NodeType</code>
-the node's type (see EN_NodeType).
+the node's type (see <a href="Enumerated-Types#NodeType"><code>NodeType</code></a>).
 
 
 ##
@@ -145,7 +145,7 @@ getNodeValue(index: number, property: NodeProperty): number;
 |  Parameter | Type | Description |
 |  --- | --- | --- |
 | index | <code>number</code> | a node's index. |
-| property | <code>NodeProperty</code> | the property to retrieve (see EN_NodeProperty). |
+| property | <code>NodeProperty</code> | the property to retrieve (see <a href="Enumerated-Types#NodeProperty"><code>NodeProperty</code></a>). |
 
 **Returns**
 
@@ -168,7 +168,7 @@ setNodeValue(index: number, property: NodeProperty, value: number): void;
 |  Parameter | Type | Description |
 |  --- | --- | --- |
 | index | <code>number</code> | a node's index (starting from 1). |
-| property | <code>NodeProperty</code> | the property to set (see EN_NodeProperty). |
+| property | <code>NodeProperty</code> | the property to set (see <a href="Enumerated-Types#NodeProperty"><code>NodeProperty</code></a>). |
 | value | <code>number</code> | the new value for the property. |
 
 Values are in units that depend on the units used for flow rate (see Measurement Units).
