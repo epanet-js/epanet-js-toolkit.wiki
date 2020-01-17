@@ -124,12 +124,12 @@ pexp: number;
 
 |  Property | Type | Description |
 |  --- | --- | --- |
-| type | <code>DemandModel</code> | Type of demand model (see EN_DemandModel). |
+| type | <code>DemandModel</code> | Type of demand model (see <a href="Enumerated-Types#DemandModel"><code>DemandModel</code></a>). |
 | pmin | <code>number</code> | Pressure below which there is no demand. |
 | preq | <code>number</code> | Pressure required to deliver full demand. |
 | pexp | <code>number</code> | Pressure exponent in demand function. |
 
-Parameters pmin, preq, and pexp are only used when the demand model is EN_PDA.
+Parameters pmin, preq, and pexp are only used when the demand model is <code>DemandModel.PDA</code>.
 
 ##
 
@@ -224,7 +224,7 @@ setDemandModel(type: DemandModel, pmin: number, preq: number, pexp: number): voi
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-| type | <code>DemandModel</code> | Type of demand model (see EN_DemandModel). |
+| type | <code>DemandModel</code> | Type of demand model (see <a href="Enumerated-Types#DemandModel"><code>DemandModel</code></a>). |
 | pmin | <code>number</code> | Pressure below which there is no demand. |
 | preq | <code>number</code> | Pressure required to deliver full demand. |
 | pexp | <code>number</code> | Pressure exponent in demand function. |
