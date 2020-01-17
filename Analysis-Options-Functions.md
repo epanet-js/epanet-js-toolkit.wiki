@@ -15,7 +15,7 @@ These functions are used to get and set analysis options.
 
 
 #### getFlowUnits
-!!Intro!!
+Retrieves a project's flow units.
 
 ```typescript
 getFlowUnits(): FlowUnits;
@@ -23,14 +23,17 @@ getFlowUnits(): FlowUnits;
 **Returns**
 
 <code>Number</code>
-!!Explain Return!!
+a flow units code (see EN_FlowUnits)
 
-!!Outro!!
+
+Flow units in liters or cubic meters implies that SI metric units are used for all other quantities in addition to flow. Otherwise US Customary units are employed.
+
 
 ##
 
 #### getOption
-!!Intro!!
+Retrieves the value of an analysis option.
+
 
 ```typescript
 getOption(option: Option): number;
@@ -39,19 +42,19 @@ getOption(option: Option): number;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
+| option | <code>Option</code> | a type of analysis option (see EN_Option). |
 
 **Returns**
 
 <code>Number</code>
-!!Explain Return!!
+the current value of the option.
 
-!!Outro!!
 
 ##
 
 #### getQualityInfo
-!!Intro!!
+Gets information about the type of water quality analysis requested.
+
 
 ```typescript
 getQualityInfo(): {
@@ -67,21 +70,27 @@ traceNode: number;
 
 ```typescript
 {
+qualType: QualityType;
+chemName: string;
+chemUnits: string;
+traceNode: number;
 }
 
 ```
 
-
 |  Property | Type | Description |
 |  --- | --- | --- |
-|  | <code></code> | |
-
-!!Outro!!
+| qualType | <code>QualityType</code> |type of analysis to run (see EN_QualityType). |
+| chemName | <code>string</code> | name of chemical constituent. |
+| chemUnits | <code>string</code> |concentration units of the constituent. |
+|traceNode  | <code>number</code> | index of the node being traced (if applicable).
+|
 
 ##
 
 #### getQualityType
-!!Intro!!
+Retrieves the type of water quality analysis to be run.
+
 
 ```typescript
 getQualityType(): {
@@ -95,6 +104,8 @@ traceNode: number;
 
 ```typescript
 {
+qualType: QualityType;
+traceNode: number;
 }
 
 ```
@@ -102,14 +113,15 @@ traceNode: number;
 
 |  Property | Type | Description |
 |  --- | --- | --- |
-|  | <code></code> | |
+| qualType | <code>QualityType</code> |the type of analysis to run (see EN_QualityType). |
+| traceNode | <code>number</code> | the index of node being traced, if qualType = EN_TRACE.|
 
-!!Outro!!
 
 ##
 
 #### getTimeParameter
-!!Intro!!
+Retrieves the value of a time parameter.
+
 
 ```typescript
 getTimeParameter(param: TimeParameter): number;
@@ -118,19 +130,19 @@ getTimeParameter(param: TimeParameter): number;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
+| param | <code>TimeParameter</code> | a time parameter code (see EN_TimeParameter). |
 
 **Returns**
 
 <code>Number</code>
-!!Explain Return!!
+the current value of the time parameter (in seconds).
 
-!!Outro!!
 
 ##
 
 #### setFlowUnits
-!!Intro!!
+Sets a project's flow units.
+
 
 ```typescript
 setFlowUnits(units: FlowUnits): void;
@@ -139,14 +151,15 @@ setFlowUnits(units: FlowUnits): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
+| units | <code>FlowUnits</code> | a flow units code (see EN_FlowUnits) |
 
-!!Outro!!
+Flow units in liters or cubic meters implies that SI metric units are used for all other quantities in addition to flow. Otherwise US Customary units are employed.
+
 
 ##
 
 #### setOption
-!!Intro!!
+Sets the value for an anlysis option.
 
 ```typescript
 setOption(option: Option, value: number): void;
@@ -155,15 +168,14 @@ setOption(option: Option, value: number): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
+| option | <code>Option</code> | a type of analysis option (see EN_Option). |
+| value | <code>number</code> | the new value assigned to the option. |
 
-!!Outro!!
 
 ##
 
 #### setQualityType
-!!Intro!!
+Sets the type of water quality analysis to run.
 
 ```typescript
 setQualityType(qualType: QualityType, chemName: string, chemUnits: string, traceNode: string): void;
@@ -172,17 +184,20 @@ setQualityType(qualType: QualityType, chemName: string, chemUnits: string, trace
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
+| qualType | <code>QualityType</code> | the type of analysis to run (see EN_QualityType). |
+| chemName | <code>string</code> | the name of the quality constituent. |
+| chemUnits | <code>string</code> | the concentration units of the constituent. |
+| traceNode | <code>string</code> | the ID name of the node being traced if qualType = EN_TRACE. |
 
-!!Outro!!
+Chemical name and units can be an empty string if the analysis is not for a chemical. The same holds for the trace node if the analysis is not for source tracing.
+
+Note that the trace node is specified by ID name and not by index.
 
 ##
 
 #### setTimeParameter
-!!Intro!!
+Sets the value of a time parameter.
+
 
 ```typescript
 setTimeParameter(param: TimeParameter, value: number): void;
@@ -192,8 +207,6 @@ setTimeParameter(param: TimeParameter, value: number): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
+| param | <code>TimeParameter</code> | a time parameter code (see EN_TimeParameter). |
+| value | <code>number</code> | the new value of the time parameter (in seconds) |
 
-
-!!Outro!!
