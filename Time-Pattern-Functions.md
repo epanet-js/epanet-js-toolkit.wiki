@@ -19,7 +19,8 @@ These functions are used for working with time patterns.
 
 
 #### addPattern
-!!Intro!!
+Adds a new time pattern to a project.
+
 
 ```typescript
 addPattern(id: string): void;
@@ -29,13 +30,16 @@ addPattern(id: string): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
+| id | <code> string</code> | the ID name of the pattern to add. |
 
-!!Outro!!
+The new pattern contains a single time period whose factor is 1.0.
+
+
 ##
 
 #### deletePattern
-!!Intro!!
+Deletes a time pattern from a project.
+
 
 ```typescript
 deletePattern(index: number): void;
@@ -45,13 +49,15 @@ deletePattern(index: number): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
+| index | <code>number</code> | the time pattern's index (starting from 1). |
 
-!!Outro!!
+
 ##
 
 #### getPatternIndex
-!!Intro!!
+Retrieves the index of a time pattern given its ID name.
+
+
 
 ```typescript
 getPatternIndex(id: string): number;
@@ -61,18 +67,20 @@ getPatternIndex(id: string): number;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
+| id | <code>string</code> | the ID name of a time pattern. |
 
 **Returns**
 
 <code>Number</code>
-!!Explain Return!!
+the time pattern's index (starting from 1).
 
-!!Outro!!
+
+
 ##
 
 #### getPatternId
-!!Intro!!
+Retrieves the ID name of a time pattern given its index.
+
 
 ```typescript
 getPatternId(index: number): string;
@@ -82,18 +90,18 @@ getPatternId(index: number): string;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
+| index | <code>number</code> | a time pattern index (starting from 1). |
 
 **Returns**
 
-<code>Number</code>
-!!Explain Return!!
+<code>string</code>
+the time pattern's ID name.
 
-!!Outro!!
+
 ##
 
 #### setPatternId
-!!Intro!!
+Changes the ID name of a time pattern given its index.
 
 ```typescript
 setPatternId(index: number, id: string): void;
@@ -103,14 +111,14 @@ setPatternId(index: number, id: string): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
+| index | <code>number</code> | a time pattern index (starting from 1). |
+| id | <code>string</code> | the time pattern's new ID name. |
 
-!!Outro!!
+
 ##
 
 #### getPatternLenth
-!!Intro!!
+Retrieves the number of time periods in a time pattern.
 
 ```typescript
 getPatternLenth(index: number): number;
@@ -120,18 +128,18 @@ getPatternLenth(index: number): number;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
+| index | <code>number</code> | a time pattern index (starting from 1). |
 
 **Returns**
 
 <code>Number</code>
-!!Explain Return!!
+the number of time periods in the pattern.
 
-!!Outro!!
+
 ##
 
 #### getPatternValue
-!!Intro!!
+Retrieves a time pattern's factor for a given time period.
 
 ```typescript
 getPatternValue(index: number, period: number): number;
@@ -141,19 +149,19 @@ getPatternValue(index: number, period: number): number;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
+| index | <code>number</code> | a time pattern index (starting from 1). |
+| period | <code>number</code> | a time period in the pattern (starting from 1). |
 
 **Returns**
 
 <code>Number</code>
-!!Explain Return!!
+the pattern factor for the given time period.
 
-!!Outro!!
+
 ##
 
 #### setPatternValue
-!!Intro!!
+Sets a time pattern's factor for a given time period.
 
 ```typescript
 setPatternValue(index: number, period: number, value: number): void;
@@ -163,15 +171,15 @@ setPatternValue(index: number, period: number, value: number): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
+| index | <code>number</code> | a time pattern index (starting from 1). |
+| period | <code>number</code> | a time period in the pattern (starting from 1). |
+| value | <code>number</code> | the new value of the pattern factor for the given time period. |
 
-!!Outro!!
+
 ##
 
 #### getAveragePatternValue
-!!Intro!!
+Retrieves the average of all pattern factors in a time pattern.
 
 ```typescript
 getAveragePatternValue(index: number): number;
@@ -181,18 +189,19 @@ getAveragePatternValue(index: number): number;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
+| index | <code>number</code> | a time pattern index (starting from 1). |
 
 **Returns**
 
 <code>Number</code>
-!!Explain Return!!
+The average of all of the time pattern's factors.
 
-!!Outro!!
+
 ##
 
 #### setPattern
-!!Intro!!
+Sets the pattern factors for a given time pattern.
+
 
 ```typescript
 setPattern(index: number, values: number[]): void;
@@ -202,7 +211,7 @@ setPattern(index: number, values: number[]): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
+| index | <code>number</code> | a time pattern index (starting from 1). |
+| values | <code>number[]</code> | an array of new pattern factor values. |
 
-!!Outro!!
+Use this function to redefine (and resize) a time pattern all at once; use EN_setpatternvalue to revise pattern factors one at a time.
