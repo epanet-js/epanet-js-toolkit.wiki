@@ -93,10 +93,10 @@ priority: number;
 
 |  Property | Type | Description |
 |  --- | --- | --- |
-| premiseCount | <code></code> | number of premises in the rule's IF section. |
-| thenActionCount | <code></code> | number of actions in the rule's THEN section. |
-| elseActionCount | <code></code> | number of actions in the rule's ELSE section. |
-| priority | <code></code> | the rule's priority value. |
+| premiseCount | <code>number</code> | number of premises in the rule's IF section. |
+| thenActionCount | <code>number</code> | number of actions in the rule's THEN section. |
+| elseActionCount | <code>number</code> | number of actions in the rule's ELSE section. |
+| priority | <code>number</code> | the rule's priority value. |
 
 
 ##
