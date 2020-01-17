@@ -23,7 +23,7 @@ getFlowUnits(): FlowUnits;
 **Returns**
 
 <code>Number</code>
-a flow units code (see EN_FlowUnits)
+a flow units code  (see <a href="Enumerated-Types#FlowUnits"><code>FlowUnits</code></a>)
 
 
 Flow units in liters or cubic meters implies that SI metric units are used for all other quantities in addition to flow. Otherwise US Customary units are employed.
@@ -42,7 +42,7 @@ getOption(option: Option): number;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-| option | <code>Option</code> | a type of analysis option (see EN_Option). |
+| option | <code>Option</code> | a type of analysis option   (see <a href="Enumerated-Types#Option"><code>Option</code></a>). |
 
 **Returns**
 
@@ -80,7 +80,7 @@ traceNode: number;
 
 |  Property | Type | Description |
 |  --- | --- | --- |
-| qualType | <code>QualityType</code> |type of analysis to run (see EN_QualityType). |
+| qualType | <code>QualityType</code> |type of analysis to run (see <a href="Enumerated-Types#QualityType"><code>QualityType</code></a>). |
 | chemName | <code>string</code> | name of chemical constituent. |
 | chemUnits | <code>string</code> |concentration units of the constituent. |
 |traceNode  | <code>number</code> | index of the node being traced (if applicable).
@@ -113,8 +113,8 @@ traceNode: number;
 
 |  Property | Type | Description |
 |  --- | --- | --- |
-| qualType | <code>QualityType</code> |the type of analysis to run (see EN_QualityType). |
-| traceNode | <code>number</code> | the index of node being traced, if qualType = EN_TRACE.|
+| qualType | <code>QualityType</code> |the type of analysis to run  (see <a href="Enumerated-Types#QualityType"><code>QualityType</code></a>). |
+| traceNode | <code>number</code> | the index of node being traced, if qualType = <code>QualityType.Trace</code>.|
 
 
 ##
@@ -130,7 +130,7 @@ getTimeParameter(param: TimeParameter): number;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-| param | <code>TimeParameter</code> | a time parameter code (see EN_TimeParameter). |
+| param | <code>TimeParameter</code> | a time parameter code (see <a href="Enumerated-Types#TimeParameter"><code>TimeParameter</code></a>). |
 
 **Returns**
 
@@ -151,7 +151,7 @@ setFlowUnits(units: FlowUnits): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-| units | <code>FlowUnits</code> | a flow units code (see EN_FlowUnits) |
+| units | <code>FlowUnits</code> | a flow units code (see <a href="Enumerated-Types#FlowUnits"><code>FlowUnits</code></a>) |
 
 Flow units in liters or cubic meters implies that SI metric units are used for all other quantities in addition to flow. Otherwise US Customary units are employed.
 
@@ -168,7 +168,7 @@ setOption(option: Option, value: number): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-| option | <code>Option</code> | a type of analysis option (see EN_Option). |
+| option | <code>Option</code> | a type of analysis option (see <a href="Enumerated-Types#Option"><code>Option</code></a>). |
 | value | <code>number</code> | the new value assigned to the option. |
 
 
@@ -184,10 +184,10 @@ setQualityType(qualType: QualityType, chemName: string, chemUnits: string, trace
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-| qualType | <code>QualityType</code> | the type of analysis to run (see EN_QualityType). |
+| qualType | <code>QualityType</code> | the type of analysis to run (see <a href="Enumerated-Types#QualityType"><code>QualityType</code></a>). |
 | chemName | <code>string</code> | the name of the quality constituent. |
 | chemUnits | <code>string</code> | the concentration units of the constituent. |
-| traceNode | <code>string</code> | the ID name of the node being traced if qualType = EN_TRACE. |
+| traceNode | <code>string</code> | the ID name of the node being traced if qualType = <code>QualityType.Trace</code>. |
 
 Chemical name and units can be an empty string if the analysis is not for a chemical. The same holds for the trace node if the analysis is not for source tracing.
 
@@ -207,6 +207,6 @@ setTimeParameter(param: TimeParameter, value: number): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-| param | <code>TimeParameter</code> | a time parameter code (see EN_TimeParameter). |
+| param | <code>TimeParameter</code> | a time parameter code (see <a href="Enumerated-Types#TimeParameter"><code>TimeParameter</code></a>). |
 | value | <code>number</code> | the new value of the time parameter (in seconds) |
 
