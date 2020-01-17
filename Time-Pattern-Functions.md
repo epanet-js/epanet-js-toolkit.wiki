@@ -214,4 +214,4 @@ setPattern(index: number, values: number[]): void;
 | index | <code>number</code> | a time pattern index (starting from 1). |
 | values | <code>number[]</code> | an array of new pattern factor values. |
 
-Use this function to redefine (and resize) a time pattern all at once; use <a href="#getPatternValue"><code>getPatternValue</code></a> to revise pattern factors one at a time.
+Use this function to redefine (and resize) a time pattern all at once; use <a href="#setPatternValue"><code>setPatternValue</code></a> to revise pattern factors one at a time.
