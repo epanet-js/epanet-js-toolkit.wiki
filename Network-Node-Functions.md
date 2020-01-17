@@ -19,7 +19,7 @@ These functions are used for working with network nodes. [More...](Network-Node-
 
 
 #### addNode
-!!Intro!!
+Adds a new node to a project.
 
 ```typescript
 addNode(id: string, nodeType: NodeType): number;
@@ -28,20 +28,21 @@ addNode(id: string, nodeType: NodeType): number;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
+| id | <code>string</code> | the ID name of the node to be added. |
+| nodeType | <code>NodeType</code> | the type of node being added (see EN_NodeType) |
 
 **Returns**
 
 <code>Number</code>
-!!Explain Return!!
+the index of the newly added node
 
-!!Outro!!
+When a new node is created all of its properties (see EN_NodeProperty) are set to 0.
+
 
 ##
 
 #### deleteNode
-!!Intro!!
+Deletes a node from a project.
 
 ```typescript
 deleteNode(index: number, actionCode: ActionCodeType): void;
@@ -50,15 +51,15 @@ deleteNode(index: number, actionCode: ActionCodeType): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
+| index | <code>number</code> | the index of the node to be deleted. |
+| actionCode | <code>ActionCodeType</code> | the action taken if any control contains the node and its links. |
 
-!!Outro!!
+If actionCode is EN_UNCONDITIONAL then the node, its incident links and all simple and rule-based controls that contain them are deleted. If set to EN_CONDITIONAL then the node is not deleted if it or its incident links appear in any controls and error code 261 is returned.
 
 ##
 
 #### getNodeIndex
-!!Intro!!
+Gets the index of a node given its ID name.
 
 ```typescript
 getNodeIndex(id: string): number;
@@ -67,19 +68,18 @@ getNodeIndex(id: string): number;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
+| id | <code>string</code> | a node ID name. |
 
 **Returns**
 
 <code>Number</code>
-!!Explain Return!!
+the node's index (starting from 1).
 
-!!Outro!!
 
 ##
 
 #### getNodeId
-!!Intro!!
+Gets the ID name of a node given its index.
 
 ```typescript
 getNodeId(index: number): string;
@@ -88,19 +88,17 @@ getNodeId(index: number): string;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
+| index | <code>number</code> | a node's index (starting from 1). |
 
 **Returns**
 
-<code>Number</code>
-!!Explain Return!!
-
-!!Outro!!
+<code>String</code>
+the node's ID name.
 
 ##
 
 #### setNodeId
-!!Intro!!
+Changes the ID name of a node.
 
 ```typescript
 setNodeId(index: number, newid: string): void;
@@ -109,15 +107,15 @@ setNodeId(index: number, newid: string): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
+| index | <code>number</code> | a node's index (starting from 1). |
+| newid | <code>string</code> | the new ID name for the node. |
 
-!!Outro!!
 
 ##
 
 #### getNodeType
-!!Intro!!
+Retrieves a node's type given its index.
+
 
 ```typescript
 getNodeType(index: number): NodeType;
@@ -126,19 +124,18 @@ getNodeType(index: number): NodeType;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
+| index | <code>number</code> | a node's index (starting from 1). |
 
 **Returns**
 
-<code>Number</code>
-!!Explain Return!!
+<code>NodeType</code>
+the node's type (see EN_NodeType).
 
-!!Outro!!
 
 ##
 
 #### getNodeValue
-!!Intro!!
+Retrieves a property value for a node.
 
 ```typescript
 getNodeValue(index: number, property: NodeProperty): number;
@@ -147,20 +144,21 @@ getNodeValue(index: number, property: NodeProperty): number;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
+| index | <code>number</code> | a node's index. |
+| property | <code>NodeProperty</code> | the property to retrieve (see EN_NodeProperty). |
 
 **Returns**
 
 <code>Number</code>
-!!Explain Return!!
+the current value of the property.
 
-!!Outro!!
+Values are returned in units that depend on the units used for flow rate (see Measurement Units).
+
 
 ##
 
 #### setNodeValue
-!!Intro!!
+Sets a property value for a node.
 
 ```typescript
 setNodeValue(index: number, property: NodeProperty, value: number): void;
@@ -169,16 +167,16 @@ setNodeValue(index: number, property: NodeProperty, value: number): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
+| index | <code>number</code> | a node's index (starting from 1). |
+| property | <code>NodeProperty</code> | the property to set (see EN_NodeProperty). |
+| value | <code>number</code> | the new value for the property. |
 
-!!Outro!!
+Values are in units that depend on the units used for flow rate (see Measurement Units).
 
 ##
 
 #### setJunctionData
-!!Intro!!
+Sets a group of properties for a junction node.
 
 ```typescript
 setJunctionData(index: number, elev: number, dmnd: number, dmndpat: string): void;
@@ -187,17 +185,17 @@ setJunctionData(index: number, elev: number, dmnd: number, dmndpat: string): voi
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
+| index | <code>number</code> | a junction node's index (starting from 1). |
+| elev | <code>number</code> | the value of the junction's elevation. |
+| dmnd | <code>number</code> | the value of the junction's primary base demand. |
+| dmndpat | <code>string</code> | the ID name of the demand's time pattern ("" for no pattern) |
 
-!!Outro!!
+These properties have units that depend on the units used for flow rate (see Measurement Units).
 
 ##
 
 #### setTankData
-!!Intro!!
+Sets a group of properties for a tank node.
 
 ```typescript
 setTankData(index: number, elev: number, initlvl: number, minlvl: number, maxlvl: number, diam: number, minvol: number, volcurve: string): void;
@@ -206,22 +204,21 @@ setTankData(index: number, elev: number, initlvl: number, minlvl: number, maxlvl
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
+| index | <code>number</code> | a tank node's index (starting from 1). |
+| elev | <code>number</code> | the tank's bottom elevation. |
+| initlvl | <code>number</code> | the initial water level in the tank. |
+| minlvl | <code>number</code> | the minimum water level for the tank. |
+| maxlvl | <code>number</code> | the maximum water level for the tank. |
+| diam | <code>number</code> | the tank's diameter (0 if a volume curve is supplied). |
+| minvol | <code>number</code> | the volume of the tank at its minimum water level. |
+| volcurve | <code>string</code> | the name of the tank's volume curve ("" for no curve) |
 
-!!Outro!!
+These properties have units that depend on the units used for flow rate (see Measurement Units).
 
 ##
 
 #### getCoordinates
-!!Intro!!
+Gets the (x,y) coordinates of a node.
 
 ```typescript
 getCoordinates(index: number): {
@@ -233,7 +230,7 @@ y: number;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
+| index | <code>number</code> | a node index (starting from 1). |
 
 **Returns**
 
@@ -241,6 +238,8 @@ y: number;
 
 ```typescript
 {
+x: number;
+y: number;
 }
 
 ```
@@ -248,14 +247,14 @@ y: number;
 
 |  Property | Type | Description |
 |  --- | --- | --- |
-|  | <code></code> | |
+| x | <code>number</code> |the node's X-coordinate value. |
+| y | <code>number</code> | the node's Y-coordinate value.|
 
-!!Outro!!
 
 ##
 
 #### setCoordinates
-!!Intro!!
+Sets the (x,y) coordinates of a node.
 
 ```typescript
 setCoordinates(index: number, x: number, y: number): void;
@@ -264,9 +263,6 @@ setCoordinates(index: number, x: number, y: number): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-|  | <code> </code> |  |
-
-!!Outro!!
-##
+| index | <code>number</code> | a node index (starting from 1). |
+| x | <code>number</code> | the node's X-coordinate value. |
+| y | <code>number</code> | the node's Y-coordinate value. |
