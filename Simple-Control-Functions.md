@@ -21,10 +21,10 @@ addControl(type: ControlType, linkIndex: number, setting: number, nodeIndex: num
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-| type | <code>ControlType</code> | the type of control to add (see EN_ControlType). |
+| type | <code>ControlType</code> | the type of control to add (see <a href="Enumerated-Types#ControlType"><code>ControlType</code></a>). |
 | linkIndex | <code>number</code> | the index of a link to control (starting from 1). |
 | setting | <code>number</code> | control setting applied to the link. |
-| nodeIndex | <code>number</code> | index of the node used to control the link (0 for EN_TIMER and EN_TIMEOFDAY controls).  |
+| nodeIndex | <code>number</code> | index of the node used to control the link (0 for <code>ControlType.Timer</code> and <code>ControlType.TimeOfDay</code> controls).  |
 | level | <code>number</code> | action level (tank level, junction pressure, or time in seconds) that triggers the control. |
 
 **Returns**
@@ -91,10 +91,10 @@ level: number;
 
 |  Property | Type | Description |
 |  --- | --- | --- |
-| type | <code>ControlType</code> | the type of control to add (see EN_ControlType). |
+| type | <code>ControlType</code> | the type of control to add (see <a href="Enumerated-Types#ControlType"><code>ControlType</code></a>). |
 | linkIndex | <code>number</code> | the index of a link to control (starting from 1). |
 | setting | <code>number</code> | control setting applied to the link. |
-| nodeIndex | <code>number</code> | index of the node used to control the link (0 for EN_TIMER and EN_TIMEOFDAY controls).  |
+| nodeIndex | <code>number</code> | index of the node used to control the link (0 for <code>ControlType.Timer</code> and <code>ControlType.TimeOfDay</code> controls).  |
 | level | <code>number</code> | action level (tank level, junction pressure, or time in seconds) that triggers the control. |
 
 
@@ -113,9 +113,9 @@ setControl(index: number, type: ControlType, linkIndex: number, setting: number,
 |  Parameter | Type | Description |
 |  --- | --- | --- |
 | index | <code>number</code> | the control's index (starting from 1). |
-| type | <code>ControlType</code> | the type of control to add (see EN_ControlType). |
+| type | <code>ControlType</code> | the type of control to add (see <a href="Enumerated-Types#ControlType"><code>ControlType</code></a>). |
 | linkIndex | <code>number</code> | the index of a link to control (starting from 1). |
 | setting | <code>number</code> | control setting applied to the link. |
-| nodeIndex | <code>number</code> | index of the node used to control the link (0 for EN_TIMER and EN_TIMEOFDAY controls).  |
+| nodeIndex | <code>number</code> | index of the node used to control the link (0 for <code>ControlType.Timer</code> and <code>ControlType.TimeOfDay</code> controls).  |
 | level | <code>number</code> | action level (tank level, junction pressure, or time in seconds) that triggers the control. |
 
