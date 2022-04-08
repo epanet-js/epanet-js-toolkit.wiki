@@ -5,6 +5,12 @@ Welcome to the epanet-js wiki!
 
 [Examples](Examples)
 
+[epanet-js Website](https://epanetjs.com/)
+
+[API](https://epanetjs.com/api/)
+
+---
+
 [Workspace Class](Workspace-Class)
 
 [Project Class](Project-Class)
